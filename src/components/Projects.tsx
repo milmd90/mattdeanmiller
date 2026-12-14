@@ -1,15 +1,33 @@
-import WebsitePost from './../posts/WebsitePost';
-import PingHeroku from './../posts/PingHeroku';
-import Imposter from './../posts/Imposter';
-import Presentation from './../posts/Presentation';
+import Panel from './panel/Panel';
 
 function Projects() {
     return (
-        <div className="page">
-            <Presentation link="/posts/presentation" />
-            <Imposter link="/posts/imposter" />
-            <PingHeroku link="/posts/pingheroku" />
-            <WebsitePost link="/posts/website" />
+        <div id='projects' className="page">
+            <div className='center column'>
+                <h2>Projects</h2>
+                <div className="panels"> 
+                    <Panel
+                        header="Presentation"
+                        panelImage="/images/screenshots/tabulator.png"
+                        handleClick={() => window.location.href = "/posts/data-science"}
+                    />
+                    <Panel
+                        header="Imposter"
+                        panelImage="/images/screenshots/scale.png"
+                        handleClick={() => window.location.href = "/posts/imposter"}
+                    />
+                    <Panel
+                        header="Ping Heroku"
+                        panelImage="/images/screenshots/tabulator.png"
+                        handleClick={() => window.location.href = "/posts/heroku"}
+                    />
+                    <Panel
+                        header="Website"
+                        panelImage="/images/screenshots/scale.png"
+                        handleClick={() => window.location.href = "/posts/website"}
+                    />
+                </div>
+            </div>
         </div>
     );
 }

@@ -11,7 +11,7 @@ import Personal from './Personal';
 import Projects from './Projects';
 
 import WebsitePost from '../posts/WebsitePost';
-import Presentation from '../posts/Presentation';
+import DataScience from '../posts/DataScience';
 import PingHeroku from '../posts/PingHeroku';
 import Imposter from '../posts/Imposter';
 
@@ -39,10 +39,10 @@ function App() {
                     <Route path="personal" element={<Personal />} />
                     <Route path="projects" element={<Projects />} />
                 </Route>
-                <Route path="/posts/pingheroku" element={<PingHeroku />} />
+                <Route path="/posts/heroku" element={<PingHeroku />} />
                 <Route path="/posts/imposter" element={<Imposter />} />
                 <Route path="/posts/website" element={<WebsitePost />} />
-                <Route path="/posts/presentation" element={<Presentation />} />
+                <Route path="/posts/data-science" element={<DataScience />} />
                 <Route path="*" element={<ErrorPage />} />
             </Routes>
         </BrowserRouter>
