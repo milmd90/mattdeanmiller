@@ -1,7 +1,11 @@
 import React, { Component } from 'react';
 import PostHeader from '../components/PostHeader';
 
-class Imposter extends Component {
+interface ImposterProps {
+    link?: string;
+}
+
+class Imposter extends Component<ImposterProps> {
     render() {
         return (
             <div className='post post-color'>

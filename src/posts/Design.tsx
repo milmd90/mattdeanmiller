@@ -1,7 +1,11 @@
 import React, { Component } from 'react';
 import PostHeader from '../components/PostHeader';
 
-class Design extends Component {
+interface DesignProps {
+    link?: string;
+}
+
+class Design extends Component<DesignProps> {
     render() {
         return (
             <div className='post post-color'>

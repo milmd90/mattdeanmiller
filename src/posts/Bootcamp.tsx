@@ -1,7 +1,11 @@
 import React, { Component } from 'react';
 import PostHeader from '../components/PostHeader';
 
-class Bootcamp extends Component {
+interface BootcampProps {
+    link?: string;
+}
+
+class Bootcamp extends Component<BootcampProps> {
     render() {
         return (
             <div className='post post-color'>

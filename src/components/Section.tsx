@@ -1,6 +1,10 @@
 import React, { Component } from 'react';
 
-class Section extends Component {
+interface SectionProps {
+    className?: string;
+}
+
+class Section extends Component<SectionProps> {
     render() {
         return (
             <div className={this.props.className}>

@@ -1,7 +1,11 @@
 import React, { Component } from 'react';
 import PostHeader from '../components/PostHeader';
 
-class PingHeroku extends Component {
+interface PingHerokuProps {
+    link?: string;
+}
+
+class PingHeroku extends Component<PingHerokuProps> {
     render() {
         return (
             <div className='post post-color'>

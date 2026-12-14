@@ -1,11 +1,12 @@
 import React, { Component } from 'react';
 import PostHeader from '../components/PostHeader';
-import CommentSection from '../components/CommentSection';
 
-class WebsitePost extends Component {
+interface WebsitePostProps {
+    link?: string;
+}
+
+class WebsitePost extends Component<WebsitePostProps> {
     render() {
-        var commentSection = this.props.link ? '' : <CommentSection post="WebsitePost"/>;
-
         return (
             <div className='post post-color'>
                 <PostHeader title="Creating a Website"

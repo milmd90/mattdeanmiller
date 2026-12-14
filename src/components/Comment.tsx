@@ -1,9 +1,15 @@
 import React, { Component } from 'react';
 
-class Comment extends Component {
+interface CommentProps {
+    author?: string;
+    time?: string;
+    text?: string;
+}
+
+class Comment extends Component<CommentProps> {
 
     render() {
-        if (!(this.props.text && this.props.text.length)) {
+        if (!this.props.text?.length) {
             return null;
         }
 

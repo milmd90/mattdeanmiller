@@ -1,7 +1,11 @@
 import React, { Component } from 'react';
 import PostHeader from '../components/PostHeader';
 
-class CreatureFeatures extends Component {
+interface CreatureFeaturesProps {
+    link?: string;
+}
+
+class CreatureFeatures extends Component<CreatureFeaturesProps> {
     render() {
         return (
             <div className='post post-color'>

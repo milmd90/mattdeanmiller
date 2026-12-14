@@ -1,4 +1,4 @@
-import LegacyApp from './components/App.jsx'
+import LegacyApp from './components/App'
 import '../public/sass/main.scss'
 
 function App() {
