@@ -37,10 +37,12 @@ function App() {
                     <Route path="cv" element={<CV />} />
                     <Route path="projects" element={<Projects />} />
                 </Route>
-                <Route path="/project/heroku" element={<PingHeroku />} />
-                <Route path="/project/imposter" element={<Imposter />} />
-                <Route path="/project/website" element={<WebsitePost />} />
-                <Route path="/project/data-science" element={<DataScience />} />
+                <Route path="/project/">
+                    <Route path="heroku" element={<PingHeroku />} />
+                    <Route path="imposter" element={<Imposter />} />
+                    <Route path="website" element={<WebsitePost />} />
+                    <Route path="data-science" element={<DataScience />} />
+                </Route>
                 <Route path="*" element={<ErrorPage />} />
             </Routes>
         </BrowserRouter>
