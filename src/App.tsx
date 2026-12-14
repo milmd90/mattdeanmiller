@@ -15,6 +15,7 @@ import WebsitePost from './projects/WebsitePost';
 import DataScience from './projects/DataScience';
 import PingHeroku from './projects/PingHeroku';
 import Imposter from './projects/Imposter';
+import Tutoring from './pages/Tutoring';
 
 function ScrollToPage() {
     const location = useLocation();
@@ -38,6 +39,7 @@ function App() {
                     <Route path="resume" element={<Resume />} />
                     <Route path="cv" element={<CV />} />
                     <Route path="projects" element={<Projects />} />
+                    <Route path="tutoring" element={<Tutoring />} />
                 </Route>
                 <Route path="/project/">
                     <Route path="heroku" element={<PingHeroku />} />
