@@ -1,4 +1,4 @@
-import Panel from './panel/Panel';
+import Panel from '../components/panel/Panel';
 
 function Projects() {
     return (
