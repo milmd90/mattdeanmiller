@@ -4,9 +4,9 @@ import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import Base from './Base';
 import ErrorPage from './ErrorPage';
 import Home from './Home';
+import About from './About';
 import Resume from './Resume';
-import Software from './Software';
-import DataScience from './DataScience';
+import CV from './CV';
 import Personal from './Personal';
 import Projects from './Projects';
 
@@ -33,9 +33,9 @@ function App() {
             <Routes>
                 <Route path="/" element={<Base />}>
                     <Route index element={<Home />} />
+                    <Route path="about" element={<About />} />
                     <Route path="resume" element={<Resume />} />
-                    <Route path="software" element={<Software />} />
-                    <Route path="datascience" element={<DataScience />} />
+                    <Route path="cv" element={<CV />} />
                     <Route path="personal" element={<Personal />} />
                     <Route path="projects" element={<Projects />} />
                 </Route>

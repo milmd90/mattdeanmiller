@@ -53,8 +53,7 @@ function Header() {
         <div className="header">
             <div className="mask"></div>
             <div className="header-links" ref={links}>
-                <div className="header-link"><Link to="/resume">RESUME</Link></div>
-                <div className="header-link"><Link to="/software">SOFTWARE</Link></div>
+                <div className="header-link"><Link to="/about">ABOUT</Link></div>
                 <div className="header-link"><Link to="/projects">PROJECTS</Link></div>
                 <div className="header-link"><Link to="/tutoring">TUTORING</Link></div>
             </div>
