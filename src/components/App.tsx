@@ -7,13 +7,12 @@ import Home from './Home';
 import About from './About';
 import Resume from './Resume';
 import CV from './CV';
-import Personal from './Personal';
 import Projects from './Projects';
 
-import WebsitePost from '../posts/WebsitePost';
-import DataScience from '../posts/DataScience';
-import PingHeroku from '../posts/PingHeroku';
-import Imposter from '../posts/Imposter';
+import WebsitePost from '../projects/WebsitePost';
+import DataScience from '../projects/DataScience';
+import PingHeroku from '../projects/PingHeroku';
+import Imposter from '../projects/Imposter';
 
 function ScrollToPage() {
     const location = useLocation();
@@ -36,13 +35,12 @@ function App() {
                     <Route path="about" element={<About />} />
                     <Route path="resume" element={<Resume />} />
                     <Route path="cv" element={<CV />} />
-                    <Route path="personal" element={<Personal />} />
                     <Route path="projects" element={<Projects />} />
                 </Route>
-                <Route path="/posts/heroku" element={<PingHeroku />} />
-                <Route path="/posts/imposter" element={<Imposter />} />
-                <Route path="/posts/website" element={<WebsitePost />} />
-                <Route path="/posts/data-science" element={<DataScience />} />
+                <Route path="/project/heroku" element={<PingHeroku />} />
+                <Route path="/project/imposter" element={<Imposter />} />
+                <Route path="/project/website" element={<WebsitePost />} />
+                <Route path="/project/data-science" element={<DataScience />} />
                 <Route path="*" element={<ErrorPage />} />
             </Routes>
         </BrowserRouter>

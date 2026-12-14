@@ -9,22 +9,22 @@ function Projects() {
                     <Panel
                         header="Presentation"
                         panelImage="/images/screenshots/tabulator.png"
-                        handleClick={() => window.location.href = "/posts/data-science"}
+                        handleClick={() => window.location.href = "/project/data-science"}
                     />
                     <Panel
                         header="Imposter"
                         panelImage="/images/screenshots/scale.png"
-                        handleClick={() => window.location.href = "/posts/imposter"}
+                        handleClick={() => window.location.href = "/project/imposter"}
                     />
                     <Panel
                         header="Ping Heroku"
                         panelImage="/images/screenshots/tabulator.png"
-                        handleClick={() => window.location.href = "/posts/heroku"}
+                        handleClick={() => window.location.href = "/project/heroku"}
                     />
                     <Panel
                         header="Website"
                         panelImage="/images/screenshots/scale.png"
-                        handleClick={() => window.location.href = "/posts/website"}
+                        handleClick={() => window.location.href = "/project/website"}
                     />
                 </div>
             </div>
