@@ -1,4 +1,4 @@
-import React, { Component, type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 interface PostHeaderProps {
     title: ReactNode;
@@ -6,22 +6,15 @@ interface PostHeaderProps {
     link?: string;
 }
 
-class PostHeader extends Component<PostHeaderProps> {
-    private readonly title: ReactNode;
+function PostHeader({ title, created, link }: PostHeaderProps) {
+    const heading = link ? <a href={link}>{title}</a> : title;
 
-    constructor(props: PostHeaderProps) {
-        super(props);
-        this.title = props.link ? <a href={props.link}>{props.title}</a> : props.title;
-    }
-
-    render() {
-        return (
-            <div className="post-header">
-                <div className="post-created">{this.props.created}</div>
-                <div className="post-title">{this.title}</div>
-            </div>
-        );
-    }
+    return (
+        <div className="post-header">
+            <div className="post-created">{created}</div>
+            <div className="post-title">{heading}</div>
+        </div>
+    );
 }
 
 export default PostHeader;

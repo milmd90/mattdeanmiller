@@ -1,17 +1,11 @@
-import React, { Component } from 'react';
+import React from 'react';
 
 interface SectionProps {
     className?: string;
 }
 
-class Section extends Component<SectionProps> {
-    render() {
-        return (
-            <div className={this.props.className}>
-
-            </div>
-        );
-    }
-};
+function Section({ className }: SectionProps) {
+    return <div className={className}></div>;
+}
 
 export default Section;

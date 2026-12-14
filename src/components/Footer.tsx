@@ -1,15 +1,13 @@
-import React, { Component } from 'react';
+import React from 'react';
 
-class Footer extends Component {
-    render() {
-        return (
-            <div className="footer">
-                <a className="fa fa-github" href="https://github.com/milmd90" target="_blank"></a>
-                <a className="fa fa-linkedin" href="https://www.linkedin.com/in/milmd90" target="_blank"></a>
-                <a className="fa fa-envelope" href="mailto:milmd90@gmail.com" target="_blank"></a>
-            </div>
-        );
-    }
-};
+function Footer() {
+    return (
+        <div className="footer">
+            <a className="fa fa-github" href="https://github.com/milmd90" target="_blank" rel="noopener noreferrer" aria-label="GitHub"></a>
+            <a className="fa fa-linkedin" href="https://www.linkedin.com/in/milmd90" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"></a>
+            <a className="fa fa-envelope" href="mailto:milmd90@gmail.com" aria-label="Email"></a>
+        </div>
+    );
+}
 
 export default Footer;

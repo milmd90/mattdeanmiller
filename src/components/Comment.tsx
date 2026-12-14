@@ -1,4 +1,4 @@
-import React, { Component } from 'react';
+import React from 'react';
 
 interface CommentProps {
     author?: string;
@@ -6,29 +6,18 @@ interface CommentProps {
     text?: string;
 }
 
-class Comment extends Component<CommentProps> {
+function Comment({ author, time, text }: CommentProps) {
+    if (!text?.length) return null;
 
-    render() {
-        if (!this.props.text?.length) {
-            return null;
-        }
-
-        return (
-            <div className="comment">
-                <div className="comment-header">
-                    <span className="comment-author">
-                        {this.props.author}
-                    </span>
-                    <span className="comment-time">
-                        {this.props.time}
-                    </span>
-                </div>
-                <div className="comment-text">
-                    {this.props.text}
-                </div>
+    return (
+        <div className="comment">
+            <div className="comment-header">
+                <span className="comment-author">{author}</span>
+                <span className="comment-time">{time}</span>
             </div>
-        );
-    }
-};
+            <div className="comment-text">{text}</div>
+        </div>
+    );
+}
 
 export default Comment;

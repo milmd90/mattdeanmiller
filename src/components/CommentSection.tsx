@@ -1,4 +1,4 @@
-import { Component, type FormEvent } from 'react';
+import { useState, type FormEvent } from 'react';
 import Comment from './Comment';
 
 interface CommentSectionProps {
@@ -11,14 +11,10 @@ interface CommentData {
     text: string;
 }
 
-interface CommentSectionState {
-    comments: CommentData[];
-}
+function CommentSection({ post }: CommentSectionProps) {
+    const [comments, setComments] = useState<CommentData[]>([]);
 
-class CommentSection extends Component<CommentSectionProps, CommentSectionState> {
-    state: CommentSectionState = { comments: [] };
-
-    onSubmit = (event: FormEvent<HTMLFormElement>) => {
+    const onSubmit = (event: FormEvent<HTMLFormElement>) => {
         event.preventDefault();
         const textarea = event.currentTarget.querySelector<HTMLTextAreaElement>('textarea');
         const text = textarea?.value.trim();
@@ -30,33 +26,31 @@ class CommentSection extends Component<CommentSectionProps, CommentSectionState>
             text,
         };
 
-        this.setState(({ comments }) => ({ comments: [comment, ...comments] }));
+        setComments((current) => [comment, ...current]);
         if (textarea) textarea.value = '';
     };
 
-    render() {
-        return (
-            <div id={this.props.post} className="comment-section">
-                <div><h4>Comments</h4></div>
-                <div className="new-comment">
-                    <form onSubmit={this.onSubmit}>
-                        <textarea />
-                        <button type="submit">Submit</button>
-                    </form>
-                </div>
-                <div className="comments">
-                    {this.state.comments.map((comment) => (
-                        <Comment
-                            key={`${comment.time}-${comment.text}`}
-                            author={comment.author}
-                            time={comment.time}
-                            text={comment.text}
-                        />
-                    ))}
-                </div>
+    return (
+        <div id={post} className="comment-section">
+            <div><h4>Comments</h4></div>
+            <div className="new-comment">
+                <form onSubmit={onSubmit}>
+                    <textarea />
+                    <button type="submit">Submit</button>
+                </form>
             </div>
-        );
-    }
+            <div className="comments">
+                {comments.map((comment) => (
+                    <Comment
+                        key={`${comment.time}-${comment.text}`}
+                        author={comment.author}
+                        time={comment.time}
+                        text={comment.text}
+                    />
+                ))}
+            </div>
+        </div>
+    );
 }
 
 export default CommentSection;
