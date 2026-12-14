@@ -1,0 +1,10 @@
+node_modules
+package-lock.json
+coverage
+build
+src/utilities/config.json
+public/bundle.js
+npm-debug.log
+*.css
+.DS_Store
+.env
