@@ -1,15 +1,15 @@
 import React from 'react';
 import PostHeader from '../components/PostHeader';
 
-interface PresentationProps {
+interface DataScienceProps {
     link?: string;
 }
 
-function Presentation({ link }: PresentationProps) {
+function DataScience({ link }: DataScienceProps) {
     return (
         <div className="post post-color">
             <PostHeader
-                title="Presentation"
+                title="Learnign from Data Presentation"
                 link={link}
                 created="27 August 2017"
             />
@@ -43,4 +43,4 @@ function Presentation({ link }: PresentationProps) {
     );
 }
 
-export default Presentation;
+export default DataScience;

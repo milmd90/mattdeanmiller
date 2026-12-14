@@ -11,7 +11,7 @@ function Header() {
         const scrollMax = 150;
         const logoMax = 200;
         const logoMin = 80;
-        const width = 600;
+        const width = 450;
 
         const setPositions = () => {
             const scroll = window.scrollY;
