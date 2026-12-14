@@ -3,7 +3,7 @@ $my-orange: rgba(250, 192, 94, 1);
 $my-green: rgba(120, 192, 145, 1);
 $my-blue: rgba(95, 159, 185, 1);
 $my-lavender: #6d7993;
-$my-grey: #aaa;
+$my-grey: #eee;
 
 .bkg-grey {
     background-color: $my-grey;
@@ -28,7 +28,7 @@ $my-grey: #aaa;
 /* General elements */
 * {
     font-family: 'Raleway', sans-serif;
-    color: white;
+    color: black;
     background: inherit;
 }
 
@@ -139,7 +139,7 @@ div {
     text-align: center;
 
     a {
-        color: white;
+        color: black;
     }
     .header-links {
         float: right;
@@ -220,7 +220,7 @@ div {
     textarea {
         color: black;
         font-size: 10pt;
-        background: white;
+        background: black;
         width: 100%;
         height: 80px;
         resize: none;

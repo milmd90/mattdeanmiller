@@ -71,15 +71,15 @@ class Header extends Component {
                         <Link to="/software">SOFTWARE</Link>
                     </div>
                     <div className="header-link">
-                        <Link to="/datascience">DATA SCIENCE</Link>
+                        <Link to="/projects">PROJECTS</Link>
                     </div>
                     <div className="header-link">
-                        <Link to="/personal">PERSONAL</Link>
+                        <Link to="/tutoring">TUTORING</Link>
                     </div>
                 </div>
                 <div className="logo">
                     <Link to="/">
-                        <img src="/assets/logo/logo_black.png" alt="MDM" useMap="#logomap"/>
+                        <img src="/assets/logo/logo_grey.png" alt="MDM" useMap="#logomap"/>
                         <map name="logomap">
                           <area className="logomap" shape="circle" coords="100,100,100" />
                         </map>
