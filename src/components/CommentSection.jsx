@@ -1,15 +1,11 @@
 import React, { Component } from 'react';
 import $ from 'jquery';
 import Comment from './Comment';
-// import DBConnection from '../utilities/DBConnection';
 
 class CommentSection extends Component {
-    componentWillMount() {
-        // this.db = new DBConnection();
-
-        this.setState({
-            comments: this.db.getPosts(this.props.post)
-        });
+    constructor(props) {
+        super(props);
+        this.state = { comments: [] };
     }
 
     onSubmit(e) {
@@ -18,25 +14,16 @@ class CommentSection extends Component {
         var d = new Date();
         var comment = {
             'author': "author",
-            'time':   d.toLocaleDateString(),
-            'text':   $('.new-comment textarea').val(),
-        }
+            'time': d.toLocaleDateString(),
+            'text': $('.new-comment textarea').val(),
+        };
 
-        // this.db.addPost(comment, (success) => {
-        //     if (success) {
-        //         this.setState({
-        //             comments: [comment].concat(this.state.comments)
-        //         });
-        //     }
-        // });
-
+        this.setState({
+            comments: [comment].concat(this.state.comments)
+        });
     }
 
     render() {
-        if (!this.state.comments) {
-            return null;
-        }
-
         return (
             <div id={this.props.post} className="comment-section">
                 <div><h4>Comments</h4></div>
@@ -49,7 +36,7 @@ class CommentSection extends Component {
                 <div className="comments">
                     {this.state.comments.map((comment) => {
                         return (
-                            <Comment author={comment.author}
+                            <Comment key={`${comment.time}-${comment.text}`} author={comment.author}
                                      time={comment.time}
                                      text={comment.text}
                             />

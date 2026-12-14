@@ -1,5 +1,5 @@
 import React, { Component } from 'react';
-import { Link, IndexLink } from 'react-router';
+import { Link } from 'react-router-dom';
 import $ from 'jquery';
 
 class Header extends Component {
@@ -17,15 +17,23 @@ class Header extends Component {
         this.center = $(window).width() / 2;
         this.scroll = $(document).scrollTop();
 
-        document.addEventListener("scroll", () => {
+        this.handleScroll = () => {
             this.scroll = $(document).scrollTop();
             this.setPositions();
-        });
-        window.addEventListener('resize', () => {
+        };
+        this.handleResize = () => {
             this.center = $(window).width() / 2;
             this.setPositions();
-        });
+        };
+
+        document.addEventListener("scroll", this.handleScroll);
+        window.addEventListener('resize', this.handleResize);
         this.setPositions();
+    }
+
+    componentWillUnmount() {
+        document.removeEventListener("scroll", this.handleScroll);
+        window.removeEventListener('resize', this.handleResize);
     }
 
     setPositions() {
@@ -70,12 +78,12 @@ class Header extends Component {
                     </div>
                 </div>
                 <div className="logo">
-                    <img src="/img/logo/logo_black.png" alt="MDM" useMap="#logomap"/>
-                    <IndexLink to="/">
+                    <Link to="/">
+                        <img src="/assets/logo/logo_black.png" alt="MDM" useMap="#logomap"/>
                         <map name="logomap">
                           <area className="logomap" shape="circle" coords="100,100,100" />
                         </map>
-                    </IndexLink>
+                    </Link>
                 </div>
                 <div className="buffer"></div>
             </div>

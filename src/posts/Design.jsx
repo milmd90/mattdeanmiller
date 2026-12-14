@@ -17,9 +17,9 @@ class Design extends Component {
                         </p>
                     </div>
                     <div className="grid-wrapper grid-6">
-                        <img className="grid-4" src="/img/logo/tanner.png" alt="tanner"/>
-                        <img className="grid-4" src="/img/logo/rikeen.png" alt="rikeen"/>
-                        <img className="grid-4" src="/img/logo/TPG.png" alt="Texas Plays Guitar"/>
+                        <img className="grid-4" src="/assets/logo/tanner.png" alt="tanner"/>
+                        <img className="grid-4" src="/assets/logo/rikeen.png" alt="rikeen"/>
+                        <img className="grid-4" src="/assets/logo/TPG.png" alt="Texas Plays Guitar"/>
                     </div>
                 </div>
             </div>

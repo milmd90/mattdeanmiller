@@ -11,7 +11,7 @@ class CreatureFeatures extends Component {
                 />
                 <div className="grid-wrapper div-nest">
                     <div className="grid-4">
-                        <img className="center" src="/img/music/creaturefeatures.jpg" alt="creature features"/>
+                        <img className="center" src="/assets/music/creaturefeatures.jpg" alt="creature features"/>
                     </div>
                     <div className="grid-8">
                         <p>

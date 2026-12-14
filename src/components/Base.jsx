@@ -1,4 +1,5 @@
 import React, { Component } from 'react';
+import { Outlet } from 'react-router-dom';
 
 import Header from './Header';
 import Footer from './Footer';
@@ -8,7 +9,7 @@ class Base extends Component {
         return (
             <div>
                 <Header/>
-                {this.props.children}
+                <Outlet />
                 <Footer/>
             </div>
         );

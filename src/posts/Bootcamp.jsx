@@ -11,7 +11,7 @@ class Bootcamp extends Component {
                 />
                 <div className="grid-wrapper div-nest">
                     <div className="grid-4">
-                        <img className="center" src="/img/smu/smulogo.png" alt="smu"/>
+                        <img className="center" src="/assets/smu/smulogo.png" alt="smu"/>
                     </div>
                     <div className="grid-8">
                         <p>
