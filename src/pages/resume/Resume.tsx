@@ -3,6 +3,7 @@ import './resume.scss';
 function Resume() {
     return (
         <div className='page'>
+            <h2>Resume</h2>
             <div className='resume'>
                 <div className='section'>
                     <div className='title'>
@@ -287,7 +288,7 @@ function Resume() {
                         </div>
                     </div>
                 </div>
-                
+
                 <div className='section'>
                     <div className='title'>
                         RESEARCH
