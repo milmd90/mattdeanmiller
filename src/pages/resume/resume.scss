@@ -1,6 +1,7 @@
 .resume {
     .section {
         .title {
+            text-align: left;
             display: inline-block;
             width: 15%;
         }
@@ -35,8 +36,12 @@
                     }
 
                     li {
-                        list-style: none;
+                        size: 12pt;
                         margin: 5px;
+                    }
+
+                    li::marker {
+                        font-size: 12pt;
                     }
 
                     .column {

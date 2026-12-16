@@ -99,6 +99,7 @@ function Resume() {
                             </div>
                             <ul className='info'>
                                 <li className='subheader'>Fullstack Bootcamp Instructor, SMU</li>
+                                <li>Engaged students in hands on experience developing React applications</li>
                                 <li>Taught fullstack material including HTML5, CSS3, JavaScript, jQuery, Node.js, Express.js, React.js, 
                                 Bookshelf.js, Java, Database Theory, Firebase, MongoDB, MySQL, Command Line, and Git</li>
                             </ul>
@@ -177,6 +178,7 @@ function Resume() {
                         </div>
                     </div>
                 </div>
+
                 <div className='section'>
                     <div className='title'>
                         CERTIFICATIONS
@@ -223,6 +225,7 @@ function Resume() {
                         </div>
                     </div>
                 </div>
+
                 <div className='section'>
                     <div className='title'>
                         BACKGROUND
@@ -284,6 +287,7 @@ function Resume() {
                         </div>
                     </div>
                 </div>
+                
                 <div className='section'>
                     <div className='title'>
                         RESEARCH
