@@ -9,19 +9,58 @@ function Resume() {
                         EXPERIENCE
                     </div>
                     <div className='content'>
+
                         <div className='subsection'>
                             <div className='info-header'>
                                 <div className='item'>
-                                    Trilogy Education Services
+                                    Sylvan Learning Center
                                 </div>
                                 <div className='date'>
-                                    10/17 - Present
+                                    04/26 - Present
                                 </div>
                             </div>
                             <ul className='info'>
-                                <li className='subheader'>Fullstack Bootcamp Instructor, SMU</li>
-                                <li>Taught fullstack material including HTML5, CSS3, JavaScript, jQuery, Node.js, Express.js, React.js, 
-                                Bookshelf.js, Java, Database Theory, Firebase, MongoDB, MySQL, Command Line, and Git</li>
+                                <li className='subheader'>Classroom Tutor</li>
+                                <li>Instructor for Math, Reading, and Writing, specializing in upper level Math and SAT Prep	</li>
+                                <li>In person and virtual instruction with students of all ages</li>
+                            </ul>
+                        </div>
+
+                        <div className='subsection'>
+                            <div className='info-header'>
+                                <div className='item'>
+                                    2U/edX
+                                </div>
+                                <div className='date'>
+                                    04/23 - 05/25
+                                </div>
+                            </div>
+                            <ul className='info'>
+                                <li className='subheader'>Software Bootcamp Instructor</li>
+                                <li>Primary instructor for in-person and virtual bootcamps focusing on web development</li>
+                                <li>Engaged students in hands on experience developing full stack web applications</li>
+                                <li>Exercised clear communication and quick debugging in unfamiliar codebases</li>
+                                <li>Course curriculum included HTML5, CSS3, JavaScript, Node, Express, Redux, jQuery, 
+                                    Handlebars, React, Context API, Tailwind, Design Patterns, Typescript, Python, 
+                                    Firebase, MongoDB, PostgresQL, GraphQL, Command Line, and Git</li>
+                            </ul>
+                        </div>
+
+                        <div className='subsection'>
+                            <div className='info-header'>
+                                <div className='item'>
+                                    Hive
+                                </div>
+                                <div className='date'>
+                                    07/22 - 04/23
+                                </div>
+                            </div>
+                            <ul className='info'>
+                                <li className='subheader'>Software Developer</li>
+                                <li>Implemented logic for new Electron Desktop API with backwards compatibility</li>
+                                <li>Consolidated polling for calendar events consumed across application</li>
+                                <li>Added support for Microsoft Outlook application integration</li>
+                                <li>Provided numerous features, performance enhancements, and bug fixes</li>
                             </ul>
                         </div>
 
@@ -31,18 +70,37 @@ function Resume() {
                                     OrderMyGear
                                 </div>
                                 <div className='date'>
-                                    01/17 - Present
+                                    01/17 - 08/21
                                 </div>
                             </div>
                             <ul className='info'>
-                                <li className='subheader'>Software Developer, Payment Processing Team</li>
-                                <li>Developed payment microservice in Go used across multiple internal applications</li> 
-                                <li>Wrote automated Jenkins task to query database and resolve Stripe transactions in invalid states</li>
+                                <li className='subheader'>Senior Software Developer, Front End Code Owner</li>
+                                <li>Technical Lead for features including Inventory Limits and Regional Pricing</li>
+                                <li>Lead cross-functional team to create documentation, designs, and stories</li>
+                                <li>Built React UI library with responsive, mobile first, servers-side-rendered components</li>
+                                <li>Developed Go microservice for internal payment processing and Stripe integration</li>
                                 <li>Restructured Stripe processing sequence to allow charge and refund idempotency</li>
-                                <li>Updated user interface to use Stripe V3 Elements for dynamic validation and improved security</li>
-                                <li>Added additional app metrics and monitors to improve Datadog alerting</li>
+                                <li>Updated store checkout to use Stripe V3 Elements for dynamic validation and improved security</li>
+                                <li>Added platform functionality to monitor and limit product available quantities </li>
                                 <li>Created a Slack App and GCP Pub/Sub to post tagged application logs to Slack channel</li>
-                                <li>Delivered roundtable presentation on machine learning and potential company applications</li>
+                                <li>Published post on Infinite Scroll and Intersection Observer API on Greenfield blog</li>
+                                <li>Delivered presentations on topics including React, machine learning, and 3D image rendering</li>
+                            </ul>
+                        </div>
+
+                        <div className='subsection'>
+                            <div className='info-header'>
+                                <div className='item'>
+                                    Trilogy Education Services
+                                </div>
+                                <div className='date'>
+                                    10/17 - 04/18
+                                </div>
+                            </div>
+                            <ul className='info'>
+                                <li className='subheader'>Fullstack Bootcamp Instructor, SMU</li>
+                                <li>Taught fullstack material including HTML5, CSS3, JavaScript, jQuery, Node.js, Express.js, React.js, 
+                                Bookshelf.js, Java, Database Theory, Firebase, MongoDB, MySQL, Command Line, and Git</li>
                             </ul>
                         </div>
 
@@ -259,6 +317,7 @@ function Resume() {
                         </div>
                     </div>
                 </div>
+
                 <div className='section'>
                     <div className='title'>
                         HONORS
@@ -267,6 +326,21 @@ function Resume() {
                         <div className='subsection'>
                             <div className='info orphan'>
                                 Taylor Physics Fellow, Rhodes College Fellow, Sigma Pi Sigma
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div className='section'>
+                    <div className='title'>
+                        TECHNOLOGIES
+                    </div>
+                    <div className='content'>
+                        <div className='subsection'>
+                            <div className='info orphan'>
+                                Javascript, Typescript, React, Node, Express, Redux, Context API, 
+                                PHP, Golang, Python, Java, GraphQL, MySQL, PostgresQL, MongoDB, 
+                                Git, Docker, Kubernetes, AWS, GCP, Copilot, Claude, Cursor, v0
                             </div>
                         </div>
                     </div>
