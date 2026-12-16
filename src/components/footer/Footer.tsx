@@ -1,3 +1,5 @@
+import './footer.scss';
+
 import React from 'react';
 
 function Footer() {

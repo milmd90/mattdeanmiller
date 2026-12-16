@@ -1,4 +1,4 @@
-import './panel.css';
+import './panel.scss';
 
 interface PanelProps {
   panelImage?: string;
