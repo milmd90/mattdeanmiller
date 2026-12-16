@@ -136,10 +136,15 @@ div {
 
 /* Header and Titles */
 .header {
+    position: fixed;
+    z-index: 10;
+    top: 0;
     display: flex;
     justify-content: space-between;
-    padding: 0 40px;
+    padding: 0 50px;
     height: 80px;
+    width: 100%;
+    box-sizing: border-box;
 
     a {
         color: black;
@@ -149,7 +154,7 @@ div {
         flex-direction: row;
         align-items: center;
         height: 80px;
-        font-size: 20pt;
+        font-size: 16pt;
 
         .header-main-text {
             display: flex;
@@ -198,6 +203,10 @@ div {
 
 .page-title {
     text-align: center;
+}
+
+.page {
+    margin-top: 80px;
 }
 
 /* Post formating */
