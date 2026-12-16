@@ -2,7 +2,7 @@ import PostHeader from '../components/post-header/PostHeader';
 
 function Bootcamp() {
     return (
-        <div className='post post-color'>
+        <div className='project'>
             <PostHeader title='SMU Bootcamp'
                         created='6 August 2017'
             />

@@ -1,14 +1,7 @@
 function Tutoring() {
     return (
         <div className='page'>
-            <div className='post'>
-                <div className='post-body'>
-                    <p className='center'>
-                        Hello! <br />
-                        I am a tutor<br />
-                    </p>
-                </div>
-            </div>
+            Hello i am a tutor
         </div>
     );
 }

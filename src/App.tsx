@@ -10,7 +10,7 @@ import CV from './pages/CV';
 import Home from './pages/Home';
 import ErrorPage from './pages/ErrorPage';
 import Projects from './pages/projects/Projects';
-import Resume from './pages/Resume';
+import Resume from './pages/resume/Resume';
 import Tutoring from './pages/Tutoring';
 
 import Website from './projects/Website';

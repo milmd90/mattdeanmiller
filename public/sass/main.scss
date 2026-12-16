@@ -30,8 +30,6 @@ a {
 }
 
 img {
-    max-width: 200px;
-
     &.center {
         margin: auto;
         display: block;
@@ -114,139 +112,13 @@ div {
     text-align: center;
 }
 
-/* Header and Titles */
-.header {
-    position: fixed;
-    z-index: 10;
-    top: 0;
-    display: flex;
-    justify-content: space-between;
-    padding: 0 50px;
-    height: 80px;
-    width: 100%;
-    box-sizing: border-box;
-
-    a {
-        color: black;
-    }
-    .header-main {
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        height: 80px;
-        font-size: 16pt;
-
-        .header-main-text {
-            display: flex;
-            align-items: center;
-            height: 80px;
-        }
-
-        .logo {
-            display: none;
-            align-items: center;
-            img {
-                width: 50px;
-                height: 50px;
-            }
-        }
-    }
-    .header-links {
-        display: flex;
-
-        .header-link {
-            display: flex;
-            justify-content: right;
-            align-items: center;
-            width: 150px;
-            height: 80px;
-        }
-    }
+.headshot {
+    border-radius: 50%;
+    width: 500px;
+    margin: 50px auto 30px auto;
 }
 
 .page {
     margin: 80px 0;
     text-align: center;
-}
-
-.post {
-    padding: 20px 200px;
-
-    .post-header {
-        margin: 20px 0;
-
-        .post-title {
-            font-size: 18pt;
-        }
-        .post-created {
-            float: right;
-        }
-    }
-
-    .subsection {
-        margin-left: -20px;
-    }
-}
-
-//Resume
-.resume {
-    .section {
-        .title {
-            display: inline-block;
-            width: 15%;
-        }
-        .content {
-            display: inline-block;
-            width: 80%;
-
-            .subsection {
-                padding-bottom: 25px;
-
-                .info-header {
-                    text-align: left;
-
-                    .item {
-                        font-size: 16pt;
-                        display: inline-block;
-                    }
-                }
-                .subheader {
-                    font-style: italic;
-                    font-size: 14pt;
-                }
-                .info {
-                    width: 80%;
-                    padding-left: 50px;
-                    text-indent: -25px;
-                    margin: 5px;
-
-                    &.orphan {
-                        padding-left: 0;
-                        text-indent: 0;
-                    }
-
-                    li {
-                        list-style: none;
-                        margin: 5px;
-                    }
-
-                    .column {
-                        display: inline-block;
-                        text-indent: 0;
-                        width: 40%;
-                    }
-                }
-                .info-date-item {
-                    display: inline-block;
-                    margin: 5px;
-                    padding-left: 50px;
-                    text-indent: -25px;
-                }
-                .date {
-                    float: right;
-                    display: inline-block;
-                }
-            }
-        }
-    }
 }

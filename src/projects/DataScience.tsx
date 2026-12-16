@@ -2,7 +2,7 @@ import PostHeader from '../components/post-header/PostHeader';
 
 function DataScience() {
     return (
-        <div className='post post-color'>
+        <div className='project'>
             <PostHeader
                 title='Learnign from Data Presentation'
                 created='27 August 2017'

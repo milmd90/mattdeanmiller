@@ -2,7 +2,7 @@ import PostHeader from '../components/post-header/PostHeader';
 
 function WebsitePost() {
     return (
-        <div className='post post-color'>
+        <div className='project'>
             <PostHeader title='Creating a Website'
                         created='10 April 2017'
             />
