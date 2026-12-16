@@ -4,21 +4,18 @@ import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import '../public/sass/main.scss'
 
 import Base from './components/Base';
-import Projects from './pages/projects/Projects';
+
 import About from './pages/About';
 import CV from './pages/CV';
 import Home from './pages/Home';
 import ErrorPage from './pages/ErrorPage';
+import Projects from './pages/projects/Projects';
 import Resume from './pages/Resume';
-
-import WebsitePost from './projects/WebsitePost';
-import DataScience from './projects/DataScience';
-import PingHeroku from './projects/PingHeroku';
-import Imposter from './projects/Imposter';
 import Tutoring from './pages/Tutoring';
-import CreatureFeatures from './projects/CreatureFeatures';
-import Bootcamp from './projects/Bootcamp';
-import Design from './projects/Design';
+
+import Website from './projects/Website';
+import DataScience from './projects/DataScience';
+import JuicePlugins from './projects/JuicePlugins';
 
 function ScrollToPage() {
     const location = useLocation();
@@ -34,7 +31,7 @@ function ScrollToPage() {
 function App() {
     return (
         <BrowserRouter>
-            <ScrollToPage />
+            {/* <ScrollToPage /> */}
             <Routes>
                 <Route path='/' element={<Base />}>
                     <Route index element={<Home />} />
@@ -45,13 +42,9 @@ function App() {
                     <Route path='tutoring' element={<Tutoring />} />
                 </Route>
                 <Route path='/project/'>
-                    <Route path='heroku' element={<PingHeroku />} />
-                    <Route path='imposter' element={<Imposter />} />
-                    <Route path='website' element={<WebsitePost />} />
+                    <Route path='juice-plugins' element={<JuicePlugins />} />
                     <Route path='data-science' element={<DataScience />} />
-                    <Route path='bootcamp' element={<Bootcamp />} />
-                    <Route path='creature-features' element={<CreatureFeatures />} />
-                    <Route path='design' element={<Design />} />
+                    <Route path='website' element={<Website />} />
                 </Route>
                 <Route path='*' element={<ErrorPage />} />
             </Routes>

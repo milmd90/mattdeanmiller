@@ -1,5 +1,3 @@
-import React from 'react';
-
 function Tutoring() {
     return (
         <div className='page'>

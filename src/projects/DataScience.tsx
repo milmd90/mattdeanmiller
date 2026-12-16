@@ -1,4 +1,3 @@
-import React from 'react';
 import PostHeader from '../components/post-header/PostHeader';
 
 function DataScience() {
