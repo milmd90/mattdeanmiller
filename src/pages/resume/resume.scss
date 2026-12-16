@@ -24,14 +24,14 @@
                     font-size: 14pt;
                 }
                 .info {
+                    text-align: left;
                     width: 80%;
-                    padding-left: 50px;
-                    text-indent: -25px;
+                    padding-left: 25px;
                     margin: 5px;
 
                     &.orphan {
                         padding-left: 0;
-                        text-indent: 0;
+                        margin: 0px;
                     }
 
                     li {
@@ -45,15 +45,16 @@
                         width: 40%;
                     }
                 }
+                .info-date {
+                    text-align: left;
+                    padding-left: 25px;
+                    margin: 5px;
+                }
                 .info-date-item {
                     display: inline-block;
-                    margin: 5px;
-                    padding-left: 50px;
-                    text-indent: -25px;
                 }
                 .date {
                     float: right;
-                    display: inline-block;
                 }
             }
         }
