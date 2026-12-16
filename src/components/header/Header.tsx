@@ -6,13 +6,7 @@ function Header() {
         <div className='header'>
             <Link to='/'>
                 <div className='header-main'>
-                    <div className='logo'>
-                        <img src='/assets/logo/logo_black.png' alt='MDM' useMap='#logomap' />
-                        <map name='logomap'>
-                            <area className='logomap' shape='circle' coords='100,100,100' />
-                        </map>
-                    </div>
-                    <div className='header-main-text'>MATT DEAN MILLER</div>
+                  MATT DEAN MILLER
                 </div>
             </Link>
             <div className='header-links'>
