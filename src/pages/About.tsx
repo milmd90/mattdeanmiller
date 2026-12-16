@@ -6,6 +6,11 @@ function About() {
       <div className='center column'>
         <h2>About</h2>
         <h3>This is where im going to tell you about myself</h3>
+        <img
+          className="center about-photo"
+          src="/assets/headshot.jpg"
+          alt="Matthew Miller"
+        />
         <div className="panels"> 
           <Panel
             header="Resume"
