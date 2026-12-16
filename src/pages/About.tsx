@@ -1,4 +1,4 @@
-import Panel from "../components/panel/Panel";
+import Panel from '../components/panel/Panel';
 
 function About() {
   return (
@@ -15,12 +15,12 @@ function About() {
           <Panel
             header="Resume"
             panelImage="/images/screenshots/tabulator.png"
-            handleClick={() => window.location.href = "/resume"}
+            handleClick={() => window.location.href = '/resume'}
           />
           <Panel
             header="CV"
             panelImage="/images/screenshots/scale.png"
-            handleClick={() => window.location.href = "/cv"}
+            handleClick={() => window.location.href = '/cv'}
           />
         </div>
       </div>

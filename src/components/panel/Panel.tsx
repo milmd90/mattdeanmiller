@@ -9,10 +9,10 @@ interface PanelProps {
 }
 
 export default function Panel(props: PanelProps) {
-  const panelImage = props.panelImage || "";
+  const panelImage = props.panelImage || '';
   const circularClass = props.circle ? 'circle' : '';
-  const header = props.header || "Panel Title";
-  const description = props.description || "";
+  const header = props.header || 'Panel Title';
+  const description = props.description || '';
   
   return (
     <div className="panel" onClick={props.handleClick}>
