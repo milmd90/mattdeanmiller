@@ -114,11 +114,13 @@ div {
 
 .headshot {
     border-radius: 50%;
-    width: 500px;
+    max-width: 500px;
+    width: 50%;
     margin: 50px auto 30px auto;
 }
 
 .page {
     margin: 80px 0;
     text-align: center;
+    padding: 0 20px
 }
