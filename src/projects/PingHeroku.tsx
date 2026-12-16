@@ -1,15 +1,10 @@
 import React from 'react';
-import PostHeader from '../components/PostHeader';
+import PostHeader from '../components/post-header/PostHeader';
 
-interface PingHerokuProps {
-    link?: string;
-}
-
-function PingHeroku({ link }: PingHerokuProps) {
+function PingHeroku() {
     return (
         <div className='post post-color'>
             <PostHeader title='Pinging Heroku'
-                        link={link}
                         created='8 August 2017'
             />
             <div className='div-nest'>

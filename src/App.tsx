@@ -4,18 +4,21 @@ import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import '../public/sass/main.scss'
 
 import Base from './components/Base';
-import ErrorPage from './pages/ErrorPage';
-import Home from './pages/Home';
+import Projects from './pages/projects/Projects';
 import About from './pages/About';
-import Resume from './pages/Resume';
 import CV from './pages/CV';
-import Projects from './pages/Projects';
+import Home from './pages/Home';
+import ErrorPage from './pages/ErrorPage';
+import Resume from './pages/Resume';
 
 import WebsitePost from './projects/WebsitePost';
 import DataScience from './projects/DataScience';
 import PingHeroku from './projects/PingHeroku';
 import Imposter from './projects/Imposter';
 import Tutoring from './pages/Tutoring';
+import CreatureFeatures from './projects/CreatureFeatures';
+import Bootcamp from './projects/Bootcamp';
+import Design from './projects/Design';
 
 function ScrollToPage() {
     const location = useLocation();
@@ -46,6 +49,9 @@ function App() {
                     <Route path='imposter' element={<Imposter />} />
                     <Route path='website' element={<WebsitePost />} />
                     <Route path='data-science' element={<DataScience />} />
+                    <Route path='bootcamp' element={<Bootcamp />} />
+                    <Route path='creature-features' element={<CreatureFeatures />} />
+                    <Route path='design' element={<Design />} />
                 </Route>
                 <Route path='*' element={<ErrorPage />} />
             </Routes>

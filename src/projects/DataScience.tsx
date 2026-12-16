@@ -1,16 +1,11 @@
 import React from 'react';
-import PostHeader from '../components/PostHeader';
+import PostHeader from '../components/post-header/PostHeader';
 
-interface DataScienceProps {
-    link?: string;
-}
-
-function DataScience({ link }: DataScienceProps) {
+function DataScience() {
     return (
         <div className='post post-color'>
             <PostHeader
                 title='Learnign from Data Presentation'
-                link={link}
                 created='27 August 2017'
             />
             <div className='grid-wrapper div-nest'>

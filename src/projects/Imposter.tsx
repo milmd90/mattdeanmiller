@@ -1,15 +1,10 @@
 import React from 'react';
-import PostHeader from '../components/PostHeader';
+import PostHeader from '../components/post-header/PostHeader';
 
-interface ImposterProps {
-    link?: string;
-}
-
-function Imposter({ link }: ImposterProps) {
+function Imposter() {
     return (
         <div className='post post-color'>
             <PostHeader title='Halt! Imposter!'
-                        link={link}
                         created='17 November 2017'
             />
             <div className='div-nest'>

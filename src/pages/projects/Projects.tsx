@@ -1,4 +1,6 @@
-import Panel from '../components/panel/Panel';
+import './projects.scss';
+
+import Panel from '../../components/panel/Panel';
 
 function Projects() {
     return (
@@ -7,7 +9,7 @@ function Projects() {
                 <h2>Projects</h2>
                 <div className='panels'> 
                     <Panel
-                        header='Presentation'
+                        header='Data Science Presentation'
                         panelImage='/images/screenshots/tabulator.png'
                         handleClick={() => window.location.href = '/project/data-science'}
                     />
@@ -25,6 +27,21 @@ function Projects() {
                         header='Website'
                         panelImage='/images/screenshots/scale.png'
                         handleClick={() => window.location.href = '/project/website'}
+                    />
+                    <Panel
+                        header='Bootcamp'
+                        panelImage='/images/screenshots/tabulator.png'
+                        handleClick={() => window.location.href = '/project/bootcamp'}
+                    />
+                    <Panel
+                        header='Creature Features'
+                        panelImage='/images/screenshots/scale.png'
+                        handleClick={() => window.location.href = '/project/creature-features'}
+                    />
+                    <Panel
+                        header='Design'
+                        panelImage='/images/screenshots/scale.png'
+                        handleClick={() => window.location.href = '/project/design'}
                     />
                 </div>
             </div>

@@ -1,15 +1,10 @@
 import React from 'react';
-import PostHeader from '../components/PostHeader';
+import PostHeader from '../components/post-header/PostHeader';
 
-interface DesignProps {
-    link?: string;
-}
-
-function Design({ link }: DesignProps) {
+function Design() {
     return (
         <div className='post post-color'>
             <PostHeader title='Graphic Design'
-                        link={link}
                         created='23 April 2017'
             />
             <div className='grid-wrapper div-nest'>

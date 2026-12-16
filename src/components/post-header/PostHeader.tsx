@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import './post-header.scss';
 
 interface PostHeaderProps {
     title: ReactNode;

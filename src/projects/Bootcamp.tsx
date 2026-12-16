@@ -1,15 +1,10 @@
 import React from 'react';
-import PostHeader from '../components/PostHeader';
+import PostHeader from '../components/post-header/PostHeader';
 
-interface BootcampProps {
-    link?: string;
-}
-
-function Bootcamp({ link }: BootcampProps) {
+function Bootcamp() {
     return (
         <div className='post post-color'>
             <PostHeader title='SMU Bootcamp'
-                        link={link}
                         created='6 August 2017'
             />
             <div className='grid-wrapper div-nest'>

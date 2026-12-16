@@ -1,15 +1,10 @@
 import React from 'react';
-import PostHeader from '../components/PostHeader';
+import PostHeader from '../components/post-header/PostHeader';
 
-interface CreatureFeaturesProps {
-    link?: string;
-}
-
-function CreatureFeatures({ link }: CreatureFeaturesProps) {
+function CreatureFeatures() {
     return (
         <div className='post post-color'>
             <PostHeader title='Creature Features'
-                        link={link}
                         created='22 April 2017'
             />
             <div className='grid-wrapper div-nest'>

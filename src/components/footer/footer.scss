@@ -2,15 +2,12 @@
     position: fixed;
     z-index: 10;
     bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    width: min(1126px, 100%);
-    box-sizing: border-box;
+    width: 100%;
     text-align: center;
-    padding: 25px;
+    padding-bottom: 8px;
 
     .fa {
-        margin: 10px;
+        margin: 5px 15px;
         font-size: 30px;
     }
 }

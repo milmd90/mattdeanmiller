@@ -1,0 +1,49 @@
+$my-orange: rgba(250, 192, 94, 1);
+$my-green: rgba(120, 192, 145, 1);
+$my-blue: rgba(95, 159, 185, 1);
+$my-lavender: #6d7993;
+
+.quote {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.post {
+    padding: 20px 200px;
+
+    .subsection {
+        margin-left: -20px;
+    }
+}
+
+.post-color {
+    &:nth-child(3n + 1) { background-color: $my-blue; }
+    &:nth-child(3n + 2) { background-color: $my-green; }
+    &:nth-child(3n + 3) { background-color: $my-lavender; }
+}
+
+.new-comment {
+    margin: 0 20px;
+
+    textarea {
+        width: 100%;
+        height: 80px;
+        resize: none;
+        color: black;
+        font-size: 10pt;
+        background: black;
+    }
+}
+
+.comments {
+    margin: 0 40px;
+
+    .comment {
+        margin: 20px;
+
+        .comment-time { float: right; }
+        .comment-text { margin-left: 20px; }
+    }
+}

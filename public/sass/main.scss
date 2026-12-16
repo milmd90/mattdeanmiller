@@ -5,26 +5,6 @@ $my-blue: rgba(95, 159, 185, 1);
 $my-lavender: #6d7993;
 $my-grey: #eee;
 
-.bkg-grey {
-    background-color: $my-grey;
-}
-
-.bkg-orange {
-    background-color: $my-orange;
-}
-
-.bkg-green {
-    background-color: $my-green;
-}
-
-.bkg-blue {
-    background-color: $my-blue;
-}
-
-.bkg-lavender {
-    background-color: $my-lavender;
-}
-
 /* General elements */
 * {
     font-family: 'Raleway', sans-serif;
@@ -185,11 +165,10 @@ div {
 }
 
 .page {
-    margin-top: 80px;
+    margin: 80px 0;
     text-align: center;
 }
 
-/* Post formating */
 .post {
     padding: 20px 200px;
 
@@ -206,46 +185,6 @@ div {
 
     .subsection {
         margin-left: -20px;
-    }
-}
-
-.post-color {
-    &:nth-child(3n+1) {
-      background-color: $my-blue;
-    }
-    &:nth-child(3n+2) {
-      background-color: $my-green;
-    }
-    &:nth-child(3n+3) {
-      background-color: $my-lavender;
-    }
-}
-
-.new-comment {
-    margin: 0 20px;
-
-    textarea {
-        color: black;
-        font-size: 10pt;
-        background: black;
-        width: 100%;
-        height: 80px;
-        resize: none;
-    }
-}
-
-.comments {
-    margin: 0 40px;
-
-    .comment {
-        margin: 20px;
-
-        .comment-time {
-            float: right;
-        }
-        .comment-text {
-            margin-left: 20px;
-        }
     }
 }
 

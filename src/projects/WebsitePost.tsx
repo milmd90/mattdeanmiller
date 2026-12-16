@@ -1,15 +1,10 @@
 import React from 'react';
-import PostHeader from '../components/PostHeader';
+import PostHeader from '../components/post-header/PostHeader';
 
-interface WebsitePostProps {
-    link?: string;
-}
-
-function WebsitePost({ link }: WebsitePostProps) {
+function WebsitePost() {
     return (
         <div className='post post-color'>
             <PostHeader title='Creating a Website'
-                        link={link}
                         created='10 April 2017'
             />
             <div className='div-nest'>
