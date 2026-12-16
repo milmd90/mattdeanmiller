@@ -1,0 +1,40 @@
+import PostHeader from '../components/post-header/PostHeader';
+
+function DataScience() {
+    return (
+        <div className='project'>
+            <PostHeader
+                title='Learnign from Data Presentation'
+                created='27 August 2017'
+            />
+            <div className='grid-wrapper div-nest'>
+                <div className='grid-8'>
+                    <p>
+                        I gave a presentation on the Kings County Housing dataset in the Machine Learning course at SMU.
+                    </p>
+                    <p>
+                        My presentation slides are available for download
+                        <a
+                            className='show-link'
+                            target='_blank'
+                            rel='noopener noreferrer'
+                            href='https://drive.google.com/file/d/0B9M8gvCUnx5_UWNSTkRzZy00Sjg/view?usp=sharing'
+                        > here</a>.
+                    </p>
+                    <p>
+                        I used the Jupyter Notebook, scikit-learn, and Python to present these ideas.
+                    </p>
+                </div>
+                <div className='grid-4'>
+                    <img
+                        className='center'
+                        src='/assets/datascience/learningfromdata.jpg'
+                        alt='Learning from data'
+                    />
+                </div>
+            </div>
+        </div>
+    );
+}
+
+export default DataScience;

@@ -1,0 +1,13 @@
+.footer {
+    position: fixed;
+    z-index: 10;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding-bottom: 8px;
+
+    .fa {
+        margin: 5px 15px;
+        font-size: 30px;
+    }
+}
