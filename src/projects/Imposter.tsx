@@ -8,13 +8,13 @@ interface ImposterProps {
 function Imposter({ link }: ImposterProps) {
     return (
         <div className='post post-color'>
-            <PostHeader title="Halt! Imposter!"
+            <PostHeader title='Halt! Imposter!'
                         link={link}
-                        created="17 November 2017"
+                        created='17 November 2017'
             />
-            <div className="div-nest">
+            <div className='div-nest'>
                 <div>
-                	<div className="quote">
+                	<div className='quote'>
                         A professional is just an amateur who gets paid. <br/>
                         - Matthew Miller
 					</div>
@@ -65,7 +65,7 @@ function Imposter({ link }: ImposterProps) {
                 </div>
 
 				<div>
-            		<div className="quote">
+            		<div className='quote'>
                         People think that computer science is the art of geniuses but the actual reality is the opposite, just many people doing things that build on each other, like a wall of mini stones.  <br/>
                         - Donald Knuth
 					</div>
@@ -82,12 +82,12 @@ function Imposter({ link }: ImposterProps) {
 				</div>
 
 				<div>
-            		<div className="quote">
+            		<div className='quote'>
                         Science is a way of thinking much more than it is a body of knowledge.  <br/>
                         - Carl Sagan
 					</div>
 
-                	<div className="quote">
+                	<div className='quote'>
                         Never memorize something that you can look up.  <br/>
                         - Albert Einstein
 					</div>
@@ -108,12 +108,12 @@ function Imposter({ link }: ImposterProps) {
 				</div>
 
 				<div>
-            		<div className="quote">
+            		<div className='quote'>
                         Programs must be written for people to read, and only incidentally for machines to execute.  <br/>
                         - Harold Abelson
 					</div>
 
-                	<div className="quote">
+                	<div className='quote'>
                         Controlling complexity is the essence of computer programming.  <br/>
                         - Brian Kernighan
 					</div>
@@ -130,12 +130,12 @@ function Imposter({ link }: ImposterProps) {
 				</div>
 
 				<div>
-            		<div className="quote">
+            		<div className='quote'>
                         We should forget about small efficiencies, say about 97% of the time: premature optimization is the root of all evil.  <br/>
                         - C.A.R. Hoare, quoted by Donald Knuth
 					</div>
 
-                	<div className="quote">
+                	<div className='quote'>
                         Everyone knows that debugging is twice as hard as writing a program in the first place.
                         So if you are as clever as you can be when you write it, how will you ever debug it?  <br/>
                         - Brian Kernighan
@@ -167,16 +167,16 @@ function Imposter({ link }: ImposterProps) {
 				</div>
 
 				<div>
-            		<div className="quote">
+            		<div className='quote'>
 						A person who never made a mistake never tried anything new.  <br/>
 						- Albert Einstein
 					</div>
 
-            		<div className="quote">
+            		<div className='quote'>
 						Move fast and break things. Unless you are breaking stuff, you are not moving fast enough.  <br/>
 						- Mark Zuckerberg
 					</div>
-            		<div className="quote">
+            		<div className='quote'>
 						There's a silly notion that failure's not an option at NASA.
 						Failure is an option here. If things are not failing, you are not innovating enough.  <br/>
 						- Elon Musk
@@ -193,7 +193,7 @@ function Imposter({ link }: ImposterProps) {
 				</div>
 
 				<div>
-            		<div className="quote">
+            		<div className='quote'>
 						It's not that I'm so smart, it's just that I stay with problems longer.  <br/>
 						- Albert Einstein
 					</div>
@@ -211,13 +211,13 @@ function Imposter({ link }: ImposterProps) {
 				</div>
 
 				<div>
-                	<div className="quote">
+                	<div className='quote'>
 						Practice isn't the thing you do once you're good.
 						It's the thing you do that makes you good.   <br/>
 						- Malcolm Gladwell
 					</div>
 
-            		<div className="quote">
+            		<div className='quote'>
 						Intellectual growth should commence at birth and cease only at death. <br/>
 						- Albert Einstein
 					</div>
@@ -238,7 +238,7 @@ function Imposter({ link }: ImposterProps) {
                 </div>
 
                 <div>
-                	<div className="quote">
+                	<div className='quote'>
                         If you can't explain it simply, you don't understand it well enough. <br/>
                         - Albert Einstein
 					</div>

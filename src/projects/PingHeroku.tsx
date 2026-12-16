@@ -8,11 +8,11 @@ interface PingHerokuProps {
 function PingHeroku({ link }: PingHerokuProps) {
     return (
         <div className='post post-color'>
-            <PostHeader title="Pinging Heroku"
+            <PostHeader title='Pinging Heroku'
                         link={link}
-                        created="8 August 2017"
+                        created='8 August 2017'
             />
-            <div className="div-nest">
+            <div className='div-nest'>
                 <p>
                     I realized after creating this site that sometimes the initial page load took a very long time.
                     At first I thought that was because loading the JavaScript bundle was taking a long time.
@@ -22,8 +22,8 @@ function PingHeroku({ link }: PingHerokuProps) {
                 </p>
                 <p>
                     A quick search got me to
-                    <a className="show-link" target="_blank"
-                        href="https://stackoverflow.com/questions/2606190/why-are-my-basic-heroku-apps-taking-two-seconds-to-load"> this </a>
+                    <a className='show-link' target='_blank'
+                        href='https://stackoverflow.com/questions/2606190/why-are-my-basic-heroku-apps-taking-two-seconds-to-load'> this </a>
                     StackOverflow post which explained the problem.
                     To trick Heroku into keeping my app in memory, I dusted off my old Raspberry Pi and wrote a script to ping my site URL.
                     This has brought the inital load time back to sub-second.

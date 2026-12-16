@@ -8,18 +8,18 @@ interface CreatureFeaturesProps {
 function CreatureFeatures({ link }: CreatureFeaturesProps) {
     return (
         <div className='post post-color'>
-            <PostHeader title="Creature Features"
+            <PostHeader title='Creature Features'
                         link={link}
-                        created="22 April 2017"
+                        created='22 April 2017'
             />
-            <div className="grid-wrapper div-nest">
-                <div className="grid-4">
-                    <img className="center" src="/assets/music/creaturefeatures.jpg" alt="creature features"/>
+            <div className='grid-wrapper div-nest'>
+                <div className='grid-4'>
+                    <img className='center' src='/assets/music/creaturefeatures.jpg' alt='creature features'/>
                 </div>
-                <div className="grid-8">
+                <div className='grid-8'>
                     <p>
-                        <a className="show-link" target="_blank"
-                            href="https://soundcloud.com/creature-features-448133117">Here </a>
+                        <a className='show-link' target='_blank'
+                            href='https://soundcloud.com/creature-features-448133117'>Here </a>
                         are three tracks I recorded with my friend, David Bergen, under the name Creature Features.
                     </p>
                 </div>
