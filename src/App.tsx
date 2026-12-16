@@ -33,21 +33,21 @@ function App() {
         <BrowserRouter>
             <ScrollToPage />
             <Routes>
-                <Route path="/" element={<Base />}>
+                <Route path='/' element={<Base />}>
                     <Route index element={<Home />} />
-                    <Route path="about" element={<About />} />
-                    <Route path="resume" element={<Resume />} />
-                    <Route path="cv" element={<CV />} />
-                    <Route path="projects" element={<Projects />} />
-                    <Route path="tutoring" element={<Tutoring />} />
+                    <Route path='about' element={<About />} />
+                    <Route path='resume' element={<Resume />} />
+                    <Route path='cv' element={<CV />} />
+                    <Route path='projects' element={<Projects />} />
+                    <Route path='tutoring' element={<Tutoring />} />
                 </Route>
-                <Route path="/project/">
-                    <Route path="heroku" element={<PingHeroku />} />
-                    <Route path="imposter" element={<Imposter />} />
-                    <Route path="website" element={<WebsitePost />} />
-                    <Route path="data-science" element={<DataScience />} />
+                <Route path='/project/'>
+                    <Route path='heroku' element={<PingHeroku />} />
+                    <Route path='imposter' element={<Imposter />} />
+                    <Route path='website' element={<WebsitePost />} />
+                    <Route path='data-science' element={<DataScience />} />
                 </Route>
-                <Route path="*" element={<ErrorPage />} />
+                <Route path='*' element={<ErrorPage />} />
             </Routes>
         </BrowserRouter>
     );

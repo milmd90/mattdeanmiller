@@ -8,15 +8,15 @@ interface BootcampProps {
 function Bootcamp({ link }: BootcampProps) {
     return (
         <div className='post post-color'>
-            <PostHeader title="SMU Bootcamp"
+            <PostHeader title='SMU Bootcamp'
                         link={link}
-                        created="6 August 2017"
+                        created='6 August 2017'
             />
-            <div className="grid-wrapper div-nest">
-                <div className="grid-4">
-                    <img className="center" src="/assets/smu/smulogo.png" alt="smu"/>
+            <div className='grid-wrapper div-nest'>
+                <div className='grid-4'>
+                    <img className='center' src='/assets/smu/smulogo.png' alt='smu'/>
                 </div>
-                <div className="grid-8">
+                <div className='grid-8'>
                     <p>
                         I just got accepted as an instructor for the Full Stack coding bootcamp at SMU!
                     </p>
@@ -28,7 +28,7 @@ function Bootcamp({ link }: BootcampProps) {
                     <p>
                         To learn more about this opportunity, check out the
                         bootcamp website
-                        <a className='show-link' target="_blank"
+                        <a className='show-link' target='_blank'
                             href='https://codingbootcamp.smu.edu/'> here</a>.
                     </p>
                 </div>

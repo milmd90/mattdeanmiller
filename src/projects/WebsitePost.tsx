@@ -8,16 +8,16 @@ interface WebsitePostProps {
 function WebsitePost({ link }: WebsitePostProps) {
     return (
         <div className='post post-color'>
-            <PostHeader title="Creating a Website"
+            <PostHeader title='Creating a Website'
                         link={link}
-                        created="10 April 2017"
+                        created='10 April 2017'
             />
-            <div className="div-nest">
+            <div className='div-nest'>
                 <div>
-                    <h3 className="section">
+                    <h3 className='section'>
                         Overview
                     </h3>
-                    <div className="div-nest">
+                    <div className='div-nest'>
                         <p>
                             This post is intended to describe how I made this website. The main purpose is to serve as a holistic overview
                             for beginners interested in building their own website from the ground up. I discuss each step only in minimal detail.
@@ -27,16 +27,16 @@ function WebsitePost({ link }: WebsitePostProps) {
                         <p>
                             This site is a Node.js application, using React, and hosted on Heroku. I use Git for my version control
                             and the code is open to view on
-                            <a className='show-link' target="_blank"
+                            <a className='show-link' target='_blank'
                                 href='https://github.com/milmd90/PersonalSite'> my GitHub page</a>.
                         </p>
                     </div>
                 </div>
                 <div>
-                    <h3 className="section">
+                    <h3 className='section'>
                         Steps:
                     </h3>
-                    <div className="div-nest">
+                    <div className='div-nest'>
                         <ul>
                             <li><a href='#node'>Create a Node project</a></li>
                             <li><a href='#tools'>React, Babel, Webpack, Express</a></li>
@@ -45,10 +45,10 @@ function WebsitePost({ link }: WebsitePostProps) {
                     </div>
                 </div>
                 <div>
-                    <h3 className="section" id='node'>
+                    <h3 className='section' id='node'>
                         Create a Node project
                     </h3>
-                    <div className="div-nest">
+                    <div className='div-nest'>
                         <p>
                             Node.js (or simply Node) is a backend Javascript runtime environment. In other words, it is used for creating
                             Javascript apps that run on servers, not just in a browser. To get started, first install node. After that creating
@@ -58,13 +58,13 @@ function WebsitePost({ link }: WebsitePostProps) {
                     </div>
                 </div>
                 <div>
-                    <h3 className="section" id='tools'>
+                    <h3 className='section' id='tools'>
                         <a href='#react'>React</a>,
                         <a href='#babel'> Babel</a>,
                         <a href='#webpack'> Webpack</a>,
                         <a href='#express'> Express</a>
                     </h3>
-                    <div className="div-nest">
+                    <div className='div-nest'>
                         <p>
                             While writing your Node application, there are several packages you should consider using.
                             Below are several packages used in this website that I strongly recommend.
@@ -72,7 +72,7 @@ function WebsitePost({ link }: WebsitePostProps) {
                             dependencies in `package.json`. This allows all of the files in the `node_modules` folder to be generated
                             simply using `npm install`.
                         </p>
-                        <h4 className="subsection" id="react">
+                        <h4 className='subsection' id='react'>
                             React
                         </h4>
                         <p>
@@ -81,7 +81,7 @@ function WebsitePost({ link }: WebsitePostProps) {
                             components, React is also very quick.
                         </p>
 
-                        <h4 className="subsection" id="babel">
+                        <h4 className='subsection' id='babel'>
                             Babel
                         </h4>
                         <p>
@@ -95,14 +95,14 @@ function WebsitePost({ link }: WebsitePostProps) {
                             ES6 is the latest version of the language specification that Javascript implements.
                             ES6 provides several helpful syntax improvements to traditional Javascript.
                         </p>
-                        <h4 className="subsection" id="webpack">
+                        <h4 className='subsection' id='webpack'>
                             Webpack
                         </h4>
                         <p>
                             Webpack is a module bundler. I use webpack to combine all of my separate js and jsx file into one javascript file
                             to be loaded into the broswer. Webpack can also be used run tasks such as Babel while bundling.
                         </p>
-                        <h4 className="subsection" id="express">
+                        <h4 className='subsection' id='express'>
                             Express
                         </h4>
                         <p>
@@ -112,10 +112,10 @@ function WebsitePost({ link }: WebsitePostProps) {
                     </div>
                 </div>
                 <div>
-                    <h3 className="section" id='gcp'>
+                    <h3 className='section' id='gcp'>
                         Deploy to Heroku
                     </h3>
-                    <div className="div-nest">
+                    <div className='div-nest'>
                         <ul>
                             <li>Create a Heroku account</li>
                             <li>Click on 'New', and then select 'Create new app'</li>

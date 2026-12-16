@@ -10,9 +10,9 @@ function PostHeader({ title, created, link }: PostHeaderProps) {
     const heading = link ? <a href={link}>{title}</a> : title;
 
     return (
-        <div className="post-header">
-            <div className="post-created">{created}</div>
-            <div className="post-title">{heading}</div>
+        <div className='post-header'>
+            <div className='post-created'>{created}</div>
+            <div className='post-title'>{heading}</div>
         </div>
     );
 }

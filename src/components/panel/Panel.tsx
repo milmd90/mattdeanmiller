@@ -15,16 +15,16 @@ export default function Panel(props: PanelProps) {
   const description = props.description || '';
   
   return (
-    <div className="panel" onClick={props.handleClick}>
+    <div className='panel' onClick={props.handleClick}>
       <div className={`panel-content ${circularClass}`}>
         <div>
           <img src={panelImage}/>
         </div>
       </div>
-      <div className="panel-header">
+      <div className='panel-header'>
         <h4>{header}</h4>
       </div>
-      <div className="panel-description">
+      <div className='panel-description'>
         <p>{description}</p>
       </div>
     </div>
