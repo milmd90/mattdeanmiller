@@ -4,12 +4,16 @@
     font-size: 13pt;
   }
 
+  .panels {
+    padding-top: 60px;
+  }
+
   .panel {
     height: calc(11.5px*40);
     width: calc(8px*40);
     border-radius: 0px;
-    margin: 20px;
-    padding-top: 200px;
+    margin: 20px 40px;
+    padding-top: 190px;
 
     .panel-header {
       font-size: 16pt;
