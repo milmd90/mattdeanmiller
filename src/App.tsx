@@ -28,12 +28,12 @@ function App() {
                     <Route path='cv' element={<CV />} />
                     <Route path='projects' element={<Projects />} />
                     <Route path='tutoring' element={<Tutoring />} />
-                </Route>
-                <Route path='/project/'>
-                    <Route path='juice-plugins' element={<JuicePlugins />} />
-                    <Route path='infinite-scroll' element={<InfiniteScrollPost />} />
-                    <Route path='data-science' element={<DataScience />} />
-                    <Route path='website' element={<Website />} />
+                    <Route path='project/'>
+                      <Route path='juice-plugins' element={<JuicePlugins />} />
+                      <Route path='infinite-scroll' element={<InfiniteScrollPost />} />
+                      <Route path='data-science' element={<DataScience />} />
+                      <Route path='website' element={<Website />} />
+                    </Route>
                 </Route>
                 <Route path='*' element={<ErrorPage />} />
             </Routes>

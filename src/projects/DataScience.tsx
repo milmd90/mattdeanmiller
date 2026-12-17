@@ -1,6 +1,6 @@
 function DataScience() {
     return (
-        <div className='project'>
+        <div>
             <div className='project-header'>
                 <div className='project-title'>Learning from Data Presentation</div>
             </div>

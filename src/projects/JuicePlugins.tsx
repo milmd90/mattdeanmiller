@@ -1,6 +1,6 @@
 function Bootcamp() {
     return (
-        <div className='project'>
+        <div>
             <div className='project-header'>
                 <div className='project-title'>Juice Plugins</div>
             </div>

@@ -1,6 +1,6 @@
 function Home() {
     return (
-        <div className='page'>
+        <div id='home'>
             <img
                 className='headshot'
                 src='/assets/headshot.jpg'

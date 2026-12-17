@@ -1,6 +1,6 @@
 function WebsitePost() {
     return (
-        <div className='project'>
+        <div>
             <div className='project-header'>
                 <div className='project-title'>Creating a Website</div>
             </div>

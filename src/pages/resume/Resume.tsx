@@ -2,7 +2,7 @@ import './resume.scss';
 
 function Resume() {
     return (
-        <div className='page'>
+        <div>
             <h2>Resume</h2>
             <div className='resume'>
                 <div className='section'>

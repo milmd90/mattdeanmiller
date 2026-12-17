@@ -2,7 +2,7 @@ import Panel from '../components/panel/Panel';
 
 function About() {
   return (
-    <div id='about' className='page'>
+    <div id='about'>
       <h2>About</h2>
       {/* <img
         className='headshot'

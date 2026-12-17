@@ -2,7 +2,7 @@ import './cv.scss'
 
 function CV() {
     return (
-        <div className='page'>
+        <div>
             <h2>Curriculum Vitae</h2>
             <div className='cv'>
                 <p>

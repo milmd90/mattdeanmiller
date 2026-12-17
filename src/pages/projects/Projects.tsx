@@ -1,10 +1,8 @@
-import './projects.scss';
-
 import Panel from '../../components/panel/Panel';
 
 function Projects() {
     return (
-        <div id='projects' className='page'>
+        <div id='projects'>
             <h2>Projects</h2>
             <div className='panels'> 
                 <Panel

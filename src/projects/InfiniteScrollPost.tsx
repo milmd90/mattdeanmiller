@@ -1,6 +1,6 @@
 function InfiniteScrollPost() {
     return (
-        <div className='project'>
+        <div>
             <div className='project-header'>
                 <div className='project-title'>Infinite Scroll and Intersection Observer API</div>
             </div>
