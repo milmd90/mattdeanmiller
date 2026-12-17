@@ -14,22 +14,22 @@ export default function Projects() {
                 />
                 <Panel
                     header='Juce Audio Plugins'
-                    panelImage='/images/screenshots/scale.png'
+                    panelImage='/assets/limiter.png'
                     handleClick={() => window.location.href = '/project/juce-plugins'}
                 />
                 <Panel
-                    header='Infinite Scroll and Intersection Observer API'
-                    panelImage='/images/screenshots/tabulator.png'
+                    header='Infinite Scroll Blog Post'
+                    panelImage='https://www.ordermygear.com/wp-content/uploads/2021/10/OMG-Engineering-Greenfield-Blog-Images-pagination.png'
                     handleClick={() => window.location.href = '/project/infinite-scroll'}
                 />
                 <Panel
-                    header='Data Science Presentation'
-                    panelImage='/images/screenshots/tabulator.png'
+                    header='Machine Learning Presentation'
+                    panelImage='https://www.kaggle.com/static/images/kaggle-wordmark-gradient-square.png'
                     handleClick={() => window.location.href = '/project/data-science'}
                 />
                 <Panel
-                    header='Building This Website'
-                    panelImage='/images/screenshots/scale.png'
+                    header='Creating This Website'
+                    panelImage='/assets/website.png'
                     handleClick={() => window.location.href = '/project/website'}
                 />
             </div>

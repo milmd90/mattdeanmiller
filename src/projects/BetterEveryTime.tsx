@@ -2,26 +2,31 @@ export default function BetterEveryTime() {
     return (
         <main className='project'>
             <h2>Better Every Time</h2>
-            <div className='project-grid'>
-                <div className='grid-8'>
-                    <p>
-                        I have created a website for guitarists and other musicians to practice and learn music theory.
-                    </p>
-                    <p>
-                        The website includes pages for generating tabs, visualizing scales, and music theory lessons.
-                    </p>
-                    <p>
-                        To visit the website, please click 
-                        <a href='http://www.bettereverytime.net'>here</a>.
-                    </p>
-                </div>
-                <div className='grid-4'>
-                    <img
-                        className='center'
-                        src='/assets/tabulator.png'
-                        alt='tabulator'
-                    />
-                </div>
+            <div className='project-content'>
+                <section>
+                    <div className='project-grid'>
+                        <div className='grid-8'>
+                            <p>
+                                I have created a website for guitarists and other musicians to practice and learn music theory.
+                            </p>
+                            <p>
+                                The website includes pages for generating tabs, visualizing scales, and music theory lessons.
+                            </p>
+                            <p>
+                                <a href='https://www.bettereverytime.net' target='_blank' rel='noopener noreferrer'>
+                                    Visit Better Every Time
+                                </a>
+                            </p>
+                        </div>
+                        <div className='grid-4'>
+                            <img
+                                className='center'
+                                src='/assets/tabulator.png'
+                                alt='tabulator'
+                            />
+                        </div>
+                    </div>
+                </section>
             </div>
         </main>
     );
