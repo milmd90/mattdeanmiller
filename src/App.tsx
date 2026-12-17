@@ -5,7 +5,7 @@ import '../public/sass/main.scss'
 import Base from './components/Base';
 
 import About from './pages/About';
-import CV from './pages/CV';
+import CV from './pages/cv/CV';
 import Home from './pages/Home';
 import ErrorPage from './pages/ErrorPage';
 import Projects from './pages/projects/Projects';
