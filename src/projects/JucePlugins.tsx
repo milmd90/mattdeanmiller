@@ -19,7 +19,6 @@ export default function JucePlugins() {
                                     a simple gain knob. After I had a working gain plugin, 
                                 </p>
                                 <p>
-                                    <a href='https://github.com/milmd90/juce-gain-plugin' target='_blank' rel='noopener noreferrer'>View the gain plugin</a>
                                     <a href='https://github.com/milmd90/juce-limiter-plugin' target='_blank' rel='noopener noreferrer'>View the limiter plugin</a>
                                 </p>
                             </div>
