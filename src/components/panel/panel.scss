@@ -45,18 +45,14 @@
   justify-content: center;
 }
 
-.panel-content {
+.panel-image {
   display: flex;
   justify-content: center;
   margin-bottom: 8px;
   height: 150px;
 }
 
-.panel-content div {
-  display: flex;
-}
-
-.panel-content img {
+.panel-image img {
   max-height: 150px;
   max-width: 100%;
   margin: auto;
