@@ -8,7 +8,7 @@ function Home() {
             />
             <h2>Hello!</h2>
             <p className='center'>
-                My name is Matt Dean Miller. <br />
+                My name is Matthew Miller. <br />
                 I am a Full Stack Web Developer and Tutor living in Los Angeles, California. <br />
                 This site primarily serves as a portfolio of my work.<br />
                 Source code for this website and other projects are on my

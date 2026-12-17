@@ -1,10 +1,3 @@
-/* Variables */
-$my-orange: rgba(250, 192, 94, 1);
-$my-green: rgba(120, 192, 145, 1);
-$my-blue: rgba(95, 159, 185, 1);
-$my-lavender: #6d7993;
-$my-grey: #eee;
-
 /* General elements */
 * {
     font-family: 'Raleway', sans-serif;
@@ -14,7 +7,7 @@ $my-grey: #eee;
 
 body {
     margin: 0;
-    background-color: $my-grey;
+    background-color: #f0f0f0;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -25,7 +18,7 @@ a {
     text-decoration: none;
 
     &.show-link {
-        color: $my-green;
+        color: rgba(120, 192, 145, 1);
     }
 }
 

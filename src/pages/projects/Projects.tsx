@@ -3,7 +3,7 @@ import Panel from '../../components/panel/Panel';
 function Projects() {
     return (
         <div id='projects'>
-            <h2>Projects</h2>
+            <h2>Portfolio</h2>
             <div className='panels'> 
                 <Panel
                     header='Better Every Time'

@@ -17,14 +17,15 @@ function Tutoring() {
                     <li>Mathematics: Arithmetic, algebra, geometry, trigonometry, probability, calculus, and advanced mathematics.</li>
                     <li>Physics: Mechanics, electricity and magnetism, waves, and fundamental principles.</li>
                     <li>Software & Programming: Computer science, coding fundamentals, software development, and problem-solving.</li>
-                    <li>Guitar & Music Theory: Reading music, rhythm, intervals, scales, chords, progressions, and more.</li>
+                    <li>Guitar: Beginner to advanced techniques, music theory, CAGED System, ear training, etc.</li>
+                    <li>Music Theory: Reading music, rhythm, intervals, scales, chords, progressions, and more.</li>
                 </ul>
                 <p className='tutoring-section-title'>What You Can Expect</p>
                 <ul className='tutoring-list expectations-list'>
                     <li>Patient, engaging, one-on-one instruction</li>
-                    <li>Personalized lessons at your own pace</li>
+                    <li>Convenient in person or online instruction</li>
                     <li>An emphasis on genuine understanding rather than memorization</li>
-                    <li>A welcoming environment for students of all ages</li>
+                    <li>Personalized lessons at your own pace</li>
                 </ul>
                 <p>
                     From elementary school students to college students and lifelong learners, all experience levels are welcome.
