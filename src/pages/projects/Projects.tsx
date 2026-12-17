@@ -1,6 +1,6 @@
-import Panel from '../../components/panel/Panel';
+import './projects.scss'
 
-function Projects() {
+export default function Projects() {
     return (
         <div id='projects'>
             <h2>Portfolio</h2>
@@ -35,4 +35,34 @@ function Projects() {
     );
 }
 
-export default Projects;
+interface PanelProps {
+  panelImage?: string;
+  circle?: boolean;
+  header?: string
+  description?: string;
+  handleClick: () => void;
+}
+
+function Panel(props: PanelProps) {
+  const panelImage = props.panelImage || '';
+  const circularClass = props.circle ? 'circle' : '';
+  const header = props.header || 'Panel Title';
+  const description = props.description || '';
+  
+  return (
+    <div className='panel' onClick={props.handleClick}>
+      <div className={`panel-content ${circularClass}`}>
+        <div>
+          <img src={panelImage}/>
+        </div>
+      </div>
+      <div className='panel-header'>
+        <h4>{header}</h4>
+      </div>
+      <div className='panel-description'>
+        <p>{description}</p>
+      </div>
+    </div>
+  )
+}
+

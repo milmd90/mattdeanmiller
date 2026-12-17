@@ -4,7 +4,7 @@ import '../public/sass/main.scss'
 
 import Base from './components/Base';
 
-import About from './pages/About';
+import About from './pages/about/About';
 import CV from './pages/cv/CV';
 import Home from './pages/Home';
 import ErrorPage from './pages/ErrorPage';
