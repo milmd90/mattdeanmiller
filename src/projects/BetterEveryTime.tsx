@@ -1,32 +1,25 @@
 function BetterEveryTime() {
     return (
-        <div>
-            <div className='project-header'>
-                <div className='project-title'>Learning from Data Presentation</div>
-            </div>
+        <div className='project'>
+            <h2>Better Every Time</h2>
             <div className='grid-wrapper div-nest'>
                 <div className='grid-8'>
                     <p>
-                        I gave a presentation on the Kings County Housing dataset in the Machine Learning course at SMU.
+                        I have created a website for guitarists and other musicians to practice and learn music theory.
                     </p>
                     <p>
-                        My presentation slides are available for download
-                        <a
-                            className='show-link'
-                            target='_blank'
-                            rel='noopener noreferrer'
-                            href='https://drive.google.com/file/d/0B9M8gvCUnx5_UWNSTkRzZy00Sjg/view?usp=sharing'
-                        > here</a>.
+                        The website includes pages for generating tabs, visualizing scales, and music theory lessons.
                     </p>
                     <p>
-                        I used the Jupyter Notebook, scikit-learn, and Python to present these ideas.
+                        To visit the website, please click 
+                        <a href='http://www.bettereverytime.net'>here</a>.
                     </p>
                 </div>
                 <div className='grid-4'>
                     <img
                         className='center'
-                        src='/assets/datascience/learningfromdata.jpg'
-                        alt='Learning from data'
+                        src='/assets/tabulator.png'
+                        alt='tabulator'
                     />
                 </div>
             </div>

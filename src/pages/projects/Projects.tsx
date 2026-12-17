@@ -1,3 +1,5 @@
+import './projects.scss'
+
 import Panel from '../../components/panel/Panel'
 
 export default function Projects() {
@@ -7,13 +9,13 @@ export default function Projects() {
             <div className='panels'> 
                 <Panel
                     header='Better Every Time'
-                    panelImage='/images/screenshots/scale.png'
-                    handleClick={() => window.location.href = 'http://www.bettereverytime.net'}
+                    panelImage='/assets/tabulator.png'
+                    handleClick={() => window.location.href = '/project/bettereverytime'}
                 />
                 <Panel
-                    header='JUICE Audio Plugins'
+                    header='Juce Audio Plugins'
                     panelImage='/images/screenshots/scale.png'
-                    handleClick={() => window.location.href = '/project/juice-plugins'}
+                    handleClick={() => window.location.href = '/project/juce-plugins'}
                 />
                 <Panel
                     header='Infinite Scroll and Intersection Observer API'

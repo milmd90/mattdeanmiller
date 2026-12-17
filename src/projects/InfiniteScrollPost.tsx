@@ -1,9 +1,7 @@
 function InfiniteScrollPost() {
     return (
         <div>
-            <div className='project-header'>
-                <div className='project-title'>Infinite Scroll and Intersection Observer API</div>
-            </div>
+            <h2>Infinite Scroll and Intersection Observer API</h2>
             <div className='grid-wrapper div-nest'>
                 <div>
                     <p>

@@ -1,9 +1,7 @@
 function WebsitePost() {
     return (
         <div>
-            <div className='project-header'>
-                <div className='project-title'>Creating a Website</div>
-            </div>
+            <h2>Creating a Website</h2>
             <div className='div-nest'>
                 <div>
                     <h3 className='section'>
