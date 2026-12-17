@@ -1,0 +1,23 @@
+#resume-cv {
+
+  > p {
+    font-size: 13pt;
+  }
+
+  .panel {
+    height: calc(11.5px*40);
+    width: calc(8px*40);
+    border-radius: 0px;
+    margin: 20px;
+    padding-top: 200px;
+
+    .panel-header {
+      font-size: 16pt;
+    }
+
+    .panel-description {
+      font-size: 9pt;
+    }
+  }
+
+}

@@ -4,7 +4,7 @@ import '../public/sass/main.scss'
 
 import Base from './components/Base';
 
-import About from './pages/about/About';
+import ResumeCV from './pages/resume-cv/ResumeCV';
 import CV from './pages/cv/CV';
 import Home from './pages/Home';
 import ErrorPage from './pages/ErrorPage';
@@ -23,7 +23,7 @@ function App() {
             <Routes>
                 <Route path='/' element={<Base />}>
                     <Route index element={<Home />} />
-                    <Route path='about' element={<About />} />
+                    <Route path='about' element={<ResumeCV />} />
                     <Route path='resume' element={<Resume />} />
                     <Route path='cv' element={<CV />} />
                     <Route path='projects' element={<Projects />} />

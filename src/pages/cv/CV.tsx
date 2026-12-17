@@ -8,7 +8,7 @@ function CV() {
                 <p>
                     My name is Matthew Miller and I am a Full Stack Web Developer with 9 years of 
                     professional experience developing software. I am proficient with a wide range 
-                    of modern tools, including React, Typescript, Redux, PostgresQL, MongoDB, and GraphQL. 
+                    of modern tools, including Typescript, React, Redux, PostgresQL, MongoDB, and GraphQL. 
                 </p>
                 <p>
                     You might be wondering about the employment gaps in my resume. 

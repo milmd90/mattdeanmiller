@@ -10,7 +10,7 @@ function Header() {
                 </div>
             </Link>
             <div className='header-links'>
-                <div className='header-link'><Link to='/about'>ABOUT</Link></div>
+                <div className='header-link'><Link to='/about'>RESUME & CV</Link></div>
                 <div className='header-link'><Link to='/projects'>PORTFOLIO</Link></div>
                 <div className='header-link'><Link to='/tutoring'>TUTORING</Link></div>
             </div>
