@@ -25,7 +25,7 @@ function DataScience() {
                 <div className='grid-4'>
                     <img
                         className='center'
-                        src='/assets/datascience/learningfromdata.jpg'
+                        src='/assets/learningfromdata.jpg'
                         alt='Learning from data'
                     />
                 </div>
