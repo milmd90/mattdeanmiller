@@ -3,7 +3,7 @@ import './tutoring.scss';
 function Tutoring() {
     return (
         <div className='page'>
-            <h2>Tutoring</h2>
+            <h2>Private Tutoring</h2>
             <div className='tutoring'>
                 <p>
                     I'm an experienced educator with years of experience teaching students of all ages 

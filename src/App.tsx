@@ -15,6 +15,7 @@ import Tutoring from './pages/tutoring/Tutoring';
 import Website from './projects/Website';
 import DataScience from './projects/DataScience';
 import JuicePlugins from './projects/JuicePlugins';
+import InfiniteScrollPost from './projects/InfiniteScrollPost';
 
 function App() {
     return (
@@ -30,6 +31,7 @@ function App() {
                 </Route>
                 <Route path='/project/'>
                     <Route path='juice-plugins' element={<JuicePlugins />} />
+                    <Route path='infinite-scroll' element={<InfiniteScrollPost />} />
                     <Route path='data-science' element={<DataScience />} />
                     <Route path='website' element={<Website />} />
                 </Route>

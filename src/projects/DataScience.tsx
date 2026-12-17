@@ -4,7 +4,7 @@ function DataScience() {
     return (
         <div className='project'>
             <PostHeader
-                title='Learnign from Data Presentation'
+                title='Learning from Data Presentation'
                 created='27 August 2017'
             />
             <div className='grid-wrapper div-nest'>

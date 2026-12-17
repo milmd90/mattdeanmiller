@@ -18,6 +18,11 @@ function Projects() {
                     handleClick={() => window.location.href = '/project/juice-plugins'}
                 />
                 <Panel
+                    header='Infinite Scroll and Intersection Observer API'
+                    panelImage='/images/screenshots/tabulator.png'
+                    handleClick={() => window.location.href = '/project/infinite-scroll'}
+                />
+                <Panel
                     header='Data Science Presentation'
                     panelImage='/images/screenshots/tabulator.png'
                     handleClick={() => window.location.href = '/project/data-science'}
