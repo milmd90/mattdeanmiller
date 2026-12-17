@@ -1,0 +1,71 @@
+.tutoring {
+	box-sizing: border-box;
+	width: min(100%, 900px);
+	margin: 0 auto;
+	padding: 0 20px;
+	text-align: left;
+
+	> p {
+		max-width: 72ch;
+		margin: 0 auto 10px;
+		line-height: 1.4;
+	}
+
+	.tutoring-section-title {
+		margin-top: 20px;
+		margin-bottom: 14px;
+		font-size: 1.2rem;
+		font-weight: 700;
+	}
+
+	.tutoring-list {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 12px;
+		margin: 0 auto 26px;
+		padding: 0;
+		list-style: none;
+
+		li {
+			position: relative;
+			padding: 16px 18px 16px 42px;
+			border: 1px solid rgba(40, 55, 60, 0.1);
+			border-radius: 12px;
+			background: #f7faf9;
+			line-height: 1.5;
+
+			&::before {
+				position: absolute;
+				top: 16px;
+				left: 17px;
+				color: #397c70;
+				content: '✓';
+				font-weight: 700;
+			}
+		}
+	}
+
+	.expectations-list {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.tutoring-contact {
+		color: #226b61;
+		font-weight: 700;
+		text-decoration: underline;
+		text-underline-offset: 3px;
+
+		&:hover {
+			color: #174b45;
+		}
+	}
+}
+
+@media (max-width: 640px) {
+	.tutoring {
+		.tutoring-list,
+		.expectations-list {
+			grid-template-columns: 1fr;
+		}
+	}
+}

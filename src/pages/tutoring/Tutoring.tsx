@@ -1,3 +1,5 @@
+import './tutoring.scss';
+
 function Tutoring() {
     return (
         <div className='page'>
@@ -9,16 +11,16 @@ function Tutoring() {
                     for an exam, developing a new skill, or simply pursuing a personal interest, 
                     I offer personalized instruction tailored to your individual goals and learning style.
                 </p>
-                <p>Subjects Offered:</p>
-                <ul>
+                <p className='tutoring-section-title'>Subjects Offered</p>
+                <ul className='tutoring-list subjects-list'>
                     <li>SAT Prep: Test taking strategies, guided lessons, and math, reading, and writing exercises</li>
                     <li>Mathematics: Arithmetic, algebra, geometry, trigonometry, probability, calculus, and advanced mathematics.</li>
                     <li>Physics: Mechanics, electricity and magnetism, waves, and fundamental principles.</li>
                     <li>Software & Programming: Computer science, coding fundamentals, software development, and problem-solving.</li>
                     <li>Guitar & Music Theory: Reading music, rhythm, intervals, scales, chords, progressions, and more.</li>
                 </ul>
-                <p>What you can expect:</p>
-                <ul>
+                <p className='tutoring-section-title'>What You Can Expect</p>
+                <ul className='tutoring-list expectations-list'>
                     <li>Patient, engaging, one-on-one instruction</li>
                     <li>Personalized lessons at your own pace</li>
                     <li>An emphasis on genuine understanding rather than memorization</li>
@@ -31,7 +33,7 @@ function Tutoring() {
                     Learning doesn't have to be intimidating. With the right guidance, even the most complex subjects can become intuitive, engaging, and rewarding.
                 </p>
                 <p>
-                    Contact me today at <a href='mailto:milmd90@gmail.com'>milmd90@gmail.com</a> to discuss your goals, rates, and availability!
+                    Contact me today at <a className='tutoring-contact' href='mailto:milmd90@gmail.com'>milmd90@gmail.com</a> to discuss your goals, rates, and availability!
                 </p>
             </div>
         </div>
