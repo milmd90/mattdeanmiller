@@ -1,11 +1,9 @@
-import PostHeader from '../components/post-header/PostHeader';
-
 function WebsitePost() {
     return (
         <div className='project'>
-            <PostHeader title='Creating a Website'
-                        created='10 April 2017'
-            />
+            <div className='project-header'>
+                <div className='project-title'>Creating a Website</div>
+            </div>
             <div className='div-nest'>
                 <div>
                     <h3 className='section'>

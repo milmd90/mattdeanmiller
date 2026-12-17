@@ -1,12 +1,9 @@
-import PostHeader from '../components/post-header/PostHeader';
-
 function DataScience() {
     return (
         <div className='project'>
-            <PostHeader
-                title='Learning from Data Presentation'
-                created='27 August 2017'
-            />
+            <div className='project-header'>
+                <div className='project-title'>Learning from Data Presentation</div>
+            </div>
             <div className='grid-wrapper div-nest'>
                 <div className='grid-8'>
                     <p>

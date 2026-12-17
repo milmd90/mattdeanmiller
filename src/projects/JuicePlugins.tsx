@@ -1,11 +1,9 @@
-import PostHeader from '../components/post-header/PostHeader';
-
 function Bootcamp() {
     return (
         <div className='project'>
-            <PostHeader title='SMU Bootcamp'
-                        created='6 August 2017'
-            />
+            <div className='project-header'>
+                <div className='project-title'>Juice Plugins</div>
+            </div>
             <div className='grid-wrapper div-nest'>
                 <div className='grid-4'>
                     <img className='center' src='/assets/smu/smulogo.png' alt='smu'/>
