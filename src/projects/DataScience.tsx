@@ -1,8 +1,8 @@
-function DataScience() {
+export default function DataScience() {
     return (
-        <div>
+        <main className='project'>
             <h2>Learning from Data Presentation</h2>
-            <div className='grid-wrapper div-nest'>
+            <div className='project-grid'>
                 <div className='grid-8'>
                     <p>
                         I gave a presentation on the Kings County Housing dataset in the Machine Learning course at SMU.
@@ -28,8 +28,6 @@ function DataScience() {
                     />
                 </div>
             </div>
-        </div>
+        </main>
     );
 }
-
-export default DataScience;

@@ -1,8 +1,8 @@
-function Bootcamp() {
+export default function JucePlugins() {
     return (
-        <div>
+        <main className='project'>
             <h2>Juce Plugins</h2>
-            <div className='grid-wrapper div-nest'>
+            <div className='project-grid'>
                 <div className='grid-4'>
                     <img className='center' src='/assets/limiter.png' alt='limiter'/>
                 </div>
@@ -25,8 +25,7 @@ function Bootcamp() {
                     </p>
                 </div>
             </div>
-        </div>
+        </main>
     );
 }
 
-export default Bootcamp;

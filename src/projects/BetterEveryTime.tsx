@@ -1,8 +1,8 @@
-function BetterEveryTime() {
+export default function BetterEveryTime() {
     return (
-        <div className='project'>
+        <main className='project'>
             <h2>Better Every Time</h2>
-            <div className='grid-wrapper div-nest'>
+            <div className='project-grid'>
                 <div className='grid-8'>
                     <p>
                         I have created a website for guitarists and other musicians to practice and learn music theory.
@@ -23,8 +23,6 @@ function BetterEveryTime() {
                     />
                 </div>
             </div>
-        </div>
+        </main>
     );
 }
-
-export default BetterEveryTime;

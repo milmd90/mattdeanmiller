@@ -1,8 +1,8 @@
-function InfiniteScrollPost() {
+export default function InfiniteScrollPost() {
     return (
-        <div>
+        <main className='project'>
             <h2>Infinite Scroll and Intersection Observer API</h2>
-            <div className='grid-wrapper div-nest'>
+            <div className='project-grid'>
                 <div>
                     <p>
                         Click
@@ -14,8 +14,6 @@ function InfiniteScrollPost() {
                     </p>
                 </div>
             </div>
-        </div>
+        </main>
     );
 }
-
-export default InfiniteScrollPost;
