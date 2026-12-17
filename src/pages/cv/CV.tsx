@@ -33,7 +33,7 @@ function CV() {
                     Through lecturing, I improved my ability to communicate complex ideas to people of any experience level. 
                     When I wasn’t lecturing, I was solving problems in students' applications. 
                     This meant quickly deciphering unfamiliar code. Additionally, the curriculum was regularly updated so I 
-                    was frequently learning new technologies to learn and teach.
+                    was frequently learning new technologies to teach.
                 </p>
                 <p>
                     Recently, 2U went bankrupt and concluded its last class. 
