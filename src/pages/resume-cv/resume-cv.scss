@@ -1,5 +1,4 @@
 #resume-cv {
-
   > p {
     font-size: 13pt;
   }
@@ -21,6 +20,18 @@
 
     .panel-description {
       font-size: 9pt;
+    }
+  }
+
+  @media (max-width: 650px) {
+    .panels {
+      padding-top: 0;
+    }
+
+    .panel {
+      min-height: 0px;
+      height: 200px;
+      padding-top: 60px;
     }
   }
 
