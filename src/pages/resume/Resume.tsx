@@ -99,9 +99,11 @@ function Resume() {
                                 </div>
                             </div>
                             <ul className='info'>
-                                <li className='subheader'>Fullstack Bootcamp Instructor, SMU</li>
-                                <li>Engaged students in hands on experience developing React applications</li>
-                                <li>Taught fullstack material including HTML5, CSS3, JavaScript, jQuery, Node.js, Express.js, React.js, 
+                                <li className='subheader'>Full Stack Bootcamp Instructor, SMU</li>
+                                <li>Primary instructor for in-person bootcamp focusing on web development</li>
+                                <li>Engaged students in hands on experience developing full stack web applications</li>
+                                <li>Exercised clear communication and quick debugging in unfamiliar codebases</li>
+                                <li>Taught full stack material including HTML5, CSS3, JavaScript, jQuery, Node.js, Express.js, React.js, 
                                 Bookshelf.js, Java, Database Theory, Firebase, MongoDB, MySQL, Command Line, and Git</li>
                             </ul>
                         </div>
@@ -180,7 +182,7 @@ function Resume() {
                     </div>
                 </div>
 
-                <div className='section'>
+                {/* <div className='section'>
                     <div className='title'>
                         CERTIFICATIONS
                     </div>
@@ -198,6 +200,7 @@ function Resume() {
                                 edX Course Certificate, License 0aa88675433542e1bfd74228dc12bd04
                             </div>
                         </div>
+
                         <div className='subsection'>
                             <div className='info-header'>
                                 <div className='item'>
@@ -211,6 +214,7 @@ function Resume() {
                                 Coursera Course Certificates, License Z6S3XZ7UZ6XN
                             </div>
                         </div>
+
                         <div className='subsection'>
                             <div className='info-header'>
                                 <div className='item'>
@@ -224,14 +228,7 @@ function Resume() {
                                 Amazon Web Services, License AWS-ADEV-5458
                             </div>
                         </div>
-                    </div>
-                </div>
 
-                <div className='section'>
-                    <div className='title'>
-                        BACKGROUND
-                    </div>
-                    <div className='content'>
                         <div className='subsection'>
                             <div className='info-header'>
                                 <div className='item'>
@@ -250,6 +247,14 @@ function Resume() {
                                 </div>
                             </div>
                         </div>
+                    </div>
+                </div> */}
+
+                {/* <div className='section'>
+                    <div className='title'>
+                        BACKGROUND
+                    </div>
+                    <div className='content'>
                         <div className='subsection'>
                             <div className='info-header'>
                                 <div className='item'>
@@ -260,7 +265,7 @@ function Resume() {
                                 </div>
                             </div>
                             <div className='info'>
-                                Updated mobile Android application to control robot
+                                Updated python mobile Android application to control team robot
                             </div>
                         </div>
                         <div className='subsection'>
@@ -287,13 +292,14 @@ function Resume() {
                             </div>
                         </div>
                     </div>
-                </div>
+                </div> */}
 
-                <div className='section'>
+                {/* <div className='section'>
                     <div className='title'>
                         RESEARCH
                     </div>
                     <div className='content'>
+
                         <div className='subsection'>
                             <div className='info-header'>
                                 <div className='item'>
@@ -304,24 +310,43 @@ function Resume() {
                                 </div>
                             </div>
                             <div className='info'>
-                                Developed theoretical model for experimental diffusion data using Mathematica
+                                <li>Developed theoretical model for experimental diffusion data using Mathematica</li>
                             </div>
                         </div>
+
                         <div className='subsection'>
                             <div className='info-header'>
                                 <div className='item'>
                                     Rhodes College Research Assistant
                                 </div>
                                 <div className='date'>
-                                    01/12 - 12/12
+                                    08/09 - 05/13
                                 </div>
                             </div>
                             <div className='info'>
-                                Studied galactic outflow through Voronoi tessellation using IDL
+                                <li>Studied galactic outflow through Voronoi tessellation using IDL</li>
+                                <li>Studied orientation of lamellar structures in Ultra-High Molecular Weight Polyethylene</li>
+                                <li>Studied nuclei energy levels of Gadolinium isotope 154</li>
+                                <li>Constructed and tested neutron detectors designed for the MoNA Collaboration</li>
+                                <li>Collaborated on experiments at the NSCL at Michigan State using MoNA</li>
+                            </div>
+                        </div>
+
+                        <div className='subsection'>
+                            <div className='info-header'>
+                                <div className='item'>
+                                    University of Alabama at Birmingham REU
+                                </div>
+                                <div className='date'>
+                                    05/11 - 08/11
+                                </div>
+                            </div>
+                            <div className='info'>
+                                <li>Studied the conversion of tungsten-based nanoparticles in CVD</li>
                             </div>
                         </div>
                     </div>
-                </div>
+                </div> */}
 
                 <div className='section'>
                     <div className='title'>
