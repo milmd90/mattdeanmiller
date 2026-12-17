@@ -9,7 +9,9 @@ function About() {
         src='/assets/headshot.jpg'
         alt='Matt Dean Miller'
       /> */}
-      <h3>This is where im going to tell you about myself</h3>
+      <h3>
+        My name is Matthew Miller and I am a Full Stack Web Developer. 
+      </h3>
       <div className='panels'> 
         <Panel
           header='Resume'
