@@ -13,8 +13,8 @@ export default function WebsitePost() {
                         <p>
                             The site is built with React and TypeScript, uses Vite for development and 
                             production builds, and is hosted on Render. The source code is available on my
-                            <a className='show-link' target='_blank' rel='noopener noreferrer'
-                                href='https://github.com/milmd90/PersonalSite'> GitHub</a>.
+                            &nbsp;<a className='show-link' target='_blank' rel='noopener noreferrer'
+                                href='https://github.com/milmd90/PersonalSite'>GitHub</a>.
                         </p>
                     </div>
                 </section>

@@ -12,6 +12,10 @@
     font-size: 13pt;
 	}
 
+  .print-ad-message {
+    display: none;
+  }
+
 	.tutoring-section-title {
 		margin-top: 20px;
 		margin-bottom: 14px;
@@ -60,13 +64,18 @@
 			color: #174b45;
 		}
 	}
-}
 
-@media (max-width: 650px) {
-	.tutoring {
-		.tutoring-list,
-		.expectations-list {
-			grid-template-columns: 1fr;
-		}
-	}
+
+  @media (max-width: 650px) {
+    .tutoring-list,
+    .expectations-list {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media print { 
+    .print-ad-message {
+      display: inline;
+    }
+  }
 }

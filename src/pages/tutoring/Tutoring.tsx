@@ -6,10 +6,13 @@ function Tutoring() {
             <h2>Private Tutoring</h2>
             <div className='tutoring'>
                 <p>
-                    I'm an experienced educator with years of experience teaching students of all ages 
-                    and skill levels. Whether you're struggling with a particular subject, preparing 
-                    for an exam, developing a new skill, or simply pursuing a personal interest, 
-                    I offer personalized instruction tailored to your individual goals and learning style.
+                    Hello! I am a professional educator with years of experience teaching students of all ages 
+                    and skill levels across many subjects. Whether you're struggling with a particular subject, preparing 
+                    for an exam, or simply pursuing a personal interest, I offer personalized instruction 
+                    tailored to your individual goals and learning style. 
+                    &nbsp;<span className='print-ad-message'>
+                        For more information regarding my background and services, please visit mattdeanmiller.com/tutoring.
+                    </span>
                 </p>
                 <p className='tutoring-section-title'>Subjects Offered</p>
                 <ul className='tutoring-list subjects-list'>
@@ -24,11 +27,11 @@ function Tutoring() {
                 <ul className='tutoring-list expectations-list'>
                     <li>Patient, engaging, one-on-one instruction</li>
                     <li>Convenient in person or online instruction</li>
-                    <li>An emphasis on genuine understanding rather than memorization</li>
+                    <li>Emphasis on understanding over memorization</li>
                     <li>Personalized lessons at your own pace</li>
                 </ul>
                 <p>
-                    From elementary school students to college students and lifelong learners, all experience levels are welcome.
+                    From elementary school students to college students and lifelong learners, all experience levels are welcome!
                 </p>
                 <p>
                     Learning doesn't have to be intimidating. With the right guidance, even the most complex subjects can become intuitive, engaging, and rewarding.

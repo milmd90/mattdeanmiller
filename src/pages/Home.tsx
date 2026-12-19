@@ -12,8 +12,8 @@ function Home() {
                 I am a Full Stack Web Developer and Tutor living in Los Angeles, California. <br />
                 This site serves as a portfolio of my work and provides details about my tutoring services.<br />
                 Source code for this website and other projects is available on my
-                <a className='show-link' target='_blank' rel='noopener noreferrer'
-                    href='https://github.com/milmd90/'> GitHub</a>.
+                &nbsp;<a className='show-link' target='_blank' rel='noopener noreferrer'
+                    href='https://github.com/milmd90/'>GitHub</a>.
             </p>
         </div>
     );

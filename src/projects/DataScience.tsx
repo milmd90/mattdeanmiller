@@ -13,12 +13,12 @@ export default function DataScience() {
                                 </p>
                                 <p>
                                     My presentation slides are available for download
-                                    <a
+                                    &nbsp;<a
                                         className='show-link'
                                         target='_blank'
                                         rel='noopener noreferrer'
                                         href='https://docs.google.com/presentation/d/1lFIURr08p5ZD-eYwxQV9PucNBUPcbnumWUzTyE_TtO8/edit?usp=sharing'
-                                    > here</a>.
+                                    >here</a>.
                                 </p>
                                 <p>
                                     I used the Jupyter Notebook, scikit-learn, and Python to present these ideas.
