@@ -12,9 +12,9 @@ export default function DataScience() {
                                     I gave a presentation on the Kings County Housing dataset in the Machine Learning course at SMU.
                                 </p>
                                 <p>
-                                    My presentation slides are available for download
-                                    &nbsp;<a
-                                        className='show-link'
+                                    My presentation slides are available for download&nbsp;
+                                    <a
+                                        className='text-link'
                                         target='_blank'
                                         rel='noopener noreferrer'
                                         href='https://docs.google.com/presentation/d/1lFIURr08p5ZD-eYwxQV9PucNBUPcbnumWUzTyE_TtO8/edit?usp=sharing'

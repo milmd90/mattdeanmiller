@@ -9,8 +9,8 @@ function Tutoring() {
                     Hello! I am a professional educator with years of experience teaching students of all ages 
                     and skill levels across many subjects. Whether you're struggling with a particular subject, preparing 
                     for an exam, or simply pursuing a personal interest, I offer personalized instruction 
-                    tailored to your individual goals and learning style. 
-                    &nbsp;<span className='print-ad-message'>
+                    tailored to your individual goals and learning style.&nbsp;
+                    <span className='print-ad-message'>
                         For more information regarding my background and services, please visit mattdeanmiller.com/tutoring.
                     </span>
                 </p>
@@ -37,7 +37,11 @@ function Tutoring() {
                     Learning doesn't have to be intimidating. With the right guidance, even the most complex subjects can become intuitive, engaging, and rewarding.
                 </p>
                 <p>
-                    Contact me today at <a className='tutoring-contact' href='mailto:milmd90@gmail.com'>milmd90@gmail.com</a> to discuss your goals, rates, and availability!
+                    Contact me today at&nbsp;
+                    <a className='tutoring-contact text-link' href='mailto:milmd90@gmail.com'>
+                        milmd90@gmail.com
+                    </a> 
+                    &nbsp;to discuss your goals, rates, and availability!
                 </p>
             </div>
         </div>

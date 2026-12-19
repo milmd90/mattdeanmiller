@@ -19,11 +19,20 @@ export default function JucePlugins() {
                                     a simple gain knob. After I had a working gain plugin, 
                                 </p>
                                 <p>
-                                    <a href='https://github.com/milmd90/juce-limiter-plugin' target='_blank' rel='noopener noreferrer'>View the limiter plugin</a>
+                                    <a 
+                                        className='text-link'
+                                        href='https://github.com/milmd90/juce-limiter-plugin' 
+                                        target='_blank' rel='noopener noreferrer'>
+                                        View the limiter plugin
+                                    </a>
                                 </p>
                             </div>
                             <div className='grid-4'>
-                                <img className='center' src='/assets/limiter.png' alt='limiter'/>
+                                <a 
+                                    href='https://github.com/milmd90/juce-limiter-plugin' 
+                                    target='_blank' rel='noopener noreferrer'>
+                                    <img className='center' src='/assets/limiter.png' alt='limiter'/>
+                                </a>
                             </div>
                         </div>
                     </div>

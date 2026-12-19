@@ -15,20 +15,30 @@ export default function BetterEveryTime() {
                                     The website includes pages for generating tabs, visualizing scales, and music theory lessons.
                                 </p>
                                 <p>
-                                    <a href='https://www.bettereverytime.net' target='_blank' rel='noopener noreferrer'>
+                                    <a 
+                                        className='text-link'
+                                        href='https://www.bettereverytime.net' 
+                                        target='_blank' 
+                                        rel='noopener noreferrer'>
                                         Visit Better Every Time
                                     </a>
                                 </p>
                             </div>
                             <div className='grid-4'>
-                                <img
-                                    className='center'
-                                    src='/assets/tabulator.png'
-                                    alt='tabulator'
-                                />
+                                <a href='https://www.bettereverytime.net' target='_blank' rel='noopener noreferrer'>
+                                    <img
+                                        className='center'
+                                        src='/assets/tabulator.png'
+                                        alt='tabulator'
+                                    />
+                                </a>
                             </div>
                         </div>
                     </div>
+                </section>
+                <section>
+                    <h3 className='section-header'>Development</h3>
+                    <div className='section-content'></div>
                 </section>
             </div>
         </main>

@@ -16,7 +16,7 @@ export default function InfiniteScrollPost() {
                         </p>
                         <p>
                             <a
-                                className='show-link'
+                                className='text-link'
                                 target='_blank'
                                 rel='noopener noreferrer'
                                 href='https://www.ordermygear.com/blog/the-advantages-of-infinite-scroll-and-intersection-observer-api/'
