@@ -119,7 +119,7 @@ function Resume() {
                             </div>
                             <ul className='info'>
                                 <li className='subheader'>Software Engineer, Visualization Team</li>
-                                <li>Created platform tools utilized by Graphiq’s internal team to create data visualizations</li>
+                                <li>Created platform tools utilized by Graphiq's internal team to create data visualizations</li>
                                 <li>Designed and built two types of interactive visualizations,
                                     which receive a combined total of 15 million views per month across top publisher sites like AOL, Fox News, USA Today</li>
                                 <li>Responsible for Graphiq's customer feedback interface, including integration and management of Intercom</li>

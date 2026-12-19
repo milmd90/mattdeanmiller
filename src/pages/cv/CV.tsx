@@ -17,27 +17,31 @@ function CV() {
                     felt an obligation to pursue a lifelong passion to the fullest.
                 </p>
                 <p>
-                    After graduating Blackbird, I returned to software and joined the New York based company Hive 
-                    working remotely as a software engineer. 
+                    After graduating from Blackbird, I returned to software and joined the New York based company 
+                    Hive working remotely as a software engineer. 
                     While working for Hive, I decided to move to Los Angeles to live with my girlfriend. 
                     Unfortunately, Hive was not authorized to employ Californians so I made the difficult 
                     decision to resign.
                 </p>
                 <p>
-                    After leaving Hive, I took a role as a course instructor for an online 2U/edX software development bootcamp. 
-                    Over each 6 month course, I taught classes ranging from 10 to 30 students how to build modern 
-                    full stack applications. 
+                    After leaving Hive, I took a role as a course instructor for an online 2U/edX software 
+                    development bootcamp where I taught classes ranging from 10 to 30 students how to build
+                    modern full stack applications. 
                 </p>
                 <p>
                     Not only was teaching personally fulfilling, I also continued to grow as a developer. 
-                    Through lecturing, I improved my ability to communicate complex ideas to people of any experience level. 
-                    When I wasn’t lecturing, I was solving problems in students' applications. 
-                    This meant quickly deciphering unfamiliar code. Additionally, the curriculum was regularly updated so I 
-                    was frequently learning new technologies to teach.
+                    Through lecturing, I improved my ability to communicate complex ideas to people of any 
+                    experience level. 
+                    When I wasn't lecturing, I was solving problems in students' applications. 
+                    This meant quickly deciphering unfamiliar code. Additionally, the curriculum was regularly 
+                    updated so I was frequently learning new technologies to teach.
                 </p>
                 <p>
                     Recently, 2U went bankrupt and concluded its last class. 
-                    Since then I have been looking for my next software role. 
+                    Since then I have been working as a tutor and searching for my next software engineering role. 
+                    I am looking for an opportunity where I can contribute to meaningful projects, 
+                    solve challenging technical problems, and collaborate with a team that 
+                    values thoughtful engineering and continuous improvement. 
                 </p>
             </div>
         </div>
