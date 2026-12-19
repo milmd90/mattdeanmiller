@@ -7,8 +7,12 @@ export default function InfiniteScrollPost() {
                     <h3 className='section-header'>Overview</h3>
                     <div className='section-content'>
                         <p>
-                            This article explores how infinite scrolling can improve browsing experiences and how the
-                            Intersection Observer API can detect when content enters the viewport.
+                            During my time as a software engineer at OrderMyGear, I authored a 
+                            technical article for the OrderMyGear Blog exploring how infinite 
+                            scrolling can create a more seamless and intuitive browsing experience. 
+                            The article discusses how developers can leverage the Intersection 
+                            Observer API to efficiently detect when elements enter the viewport, 
+                            dynamically load content, and improve the overall user experience.
                         </p>
                         <p>
                             <a
