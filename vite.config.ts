@@ -11,7 +11,10 @@ export default defineConfig({
     apply: 'serve',
   },
   server: {
-    allowedHosts: ['mattdeanmiller-iftj.onrender.com'],
+    allowedHosts: [
+      'mattdeanmiller-iftj.onrender.com',
+      'mattdeanmiller.com'
+    ],
     host: '0.0.0.0',
     port,
   },
