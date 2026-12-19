@@ -12,6 +12,7 @@ export default defineConfig({
   },
   server: {
     allowedHosts: ['mattdeanmiller-iftj.onrender.com'],
+    host: '0.0.0.0',
     port,
   },
   preview: {
