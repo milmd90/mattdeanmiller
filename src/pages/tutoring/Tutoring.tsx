@@ -20,7 +20,7 @@ function Tutoring() {
                     <li>Mathematics: Arithmetic, algebra, geometry, trigonometry, probability, calculus, and advanced mathematics.</li>
                     <li>Physics: Mechanics, electricity and magnetism, waves, and fundamental principles.</li>
                     <li>Software & Programming: Computer science, coding fundamentals, software development, and problem-solving.</li>
-                    <li>Guitar: Beginner to advanced techniques, music theory, CAGED System, ear training, etc.</li>
+                    <li>Guitar: Beginner to advanced techniques, music theory, CAGED system, ear training, etc.</li>
                     <li>Music Theory: Reading music, rhythm, intervals, scales, chords, progressions, and more.</li>
                 </ul>
                 <p className='tutoring-section-title'>What You Can Expect</p>
