@@ -12,6 +12,7 @@
 .panel {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   box-sizing: border-box;
   border: 1px solid #bbb;
   background: #f8f8f8;
@@ -38,6 +39,9 @@
 .panel-header {
   display: flex;
   justify-content: center;
+  h4 {
+    margin: 0;
+  }
 }
 
 .panel-image {
