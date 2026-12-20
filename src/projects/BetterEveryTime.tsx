@@ -8,7 +8,7 @@ export default function BetterEveryTime() {
                     <div className='section-content'><div className='project-grid'>
                             <div className='grid-8'>
                             <p>
-                                I have created a website with tools and lessons for guitarists.
+                                Better Every Time is a website I made with tools and lessons for guitarists.
                                 There are three main pages: the Tabulator, Scales and Arpeggios, and Music Theory Lessons.
                                 The Tabulator is a way for guitarusts to explore different ways to translate chords into tabs.
                                 Next, the Scales and Arpeggios page allows guitarists to visualize scales all over the fretboard.
