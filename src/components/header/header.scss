@@ -1,18 +1,38 @@
-.header {
+.desktop-header, 
+.mobile-header {
     position: fixed;
     z-index: 10;
     top: 0;
-    display: flex;
-    justify-content: space-between;
-    box-sizing: border-box;
     width: 100%;
     height: 80px;
+    justify-content: space-between;
+    box-sizing: border-box;
     padding: 0 50px;
 
     a {
         color: black;
         text-decoration: none;
     }
+}
+
+.mobile-header {
+    display: none;
+
+    .header-links {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        width: 100%;
+        height: 100%;
+    }
+
+    a {
+        font-size: 1.5rem;
+    }
+}
+
+.desktop-header {
+    display: flex;
 
     .header-main {
         display: flex;
@@ -26,11 +46,20 @@
     .header-links {
         display: flex;
 
-        .header-link {
+        & > * {
             display: flex;
             justify-content: right;
             align-items: center;
             width: 150px;
         }
+    }
+}
+
+@media (max-width: 650px) {
+    .desktop-header {
+        display: none;
+    }
+    .mobile-header {
+        display: flex;
     }
 }
