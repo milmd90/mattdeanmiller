@@ -1,67 +1,79 @@
 .resume {
     .section {
-        .title {
-            text-align: left;
-            display: inline-block;
-            width: 15%;
-        }
-        .content {
-            display: inline-block;
-            width: 80%;
+        display: flex;
+    }
+    .title {
+        text-align: left;
+        display: inline-block;
+        width: 15%;
+        margin-bottom: 12pt;;
+    }
+    .content {
+        display: inline-block;
+        width: 80%;
 
-            .subsection {
-                padding-bottom: 25px;
+        .subsection {
+            padding-bottom: 25px;
 
-                .info-header {
-                    text-align: left;
+            .info-header {
+                text-align: left;
 
-                    .item {
-                        font-size: 14pt;
-                        display: inline-block;
-                    }
-                }
-                .subheader {
-                    font-style: italic;
-                    font-size: 13pt;
-                }
-                .info {
-                    text-align: left;
-                    width: 80%;
-                    padding-left: 25px;
-                    margin: 5px;
-
-                    &.orphan {
-                        padding-left: 0;
-                        margin: 0px;
-                    }
-
-                    li {
-                        size: 12pt;
-                        line-height: 1.4;
-                    }
-
-                    li::marker {
-                        font-size: 12pt;
-                    }
-
-                    .column {
-                        display: inline-block;
-                        text-indent: 0;
-                        width: 40%;
-                    }
-                }
-                .info-date {
-                    text-align: left;
-                    padding-left: 25px;
-                    margin: 5px;
-                }
-                .info-date-item {
+                .item {
+                    font-size: 14pt;
                     display: inline-block;
                 }
-                .date {
-                    float: right;
+            }
+            .subheader {
+                font-style: italic;
+                font-size: 13pt;
+            }
+            .info {
+                text-align: left;
+                width: 80%;
+                padding-left: 25px;
+                margin: 5px;
+
+                &.orphan {
+                    padding-left: 0;
+                    margin: 0px;
                 }
+
+                li {
+                    size: 12pt;
+                    line-height: 1.4;
+                }
+
+                li::marker {
+                    font-size: 12pt;
+                }
+
+                .column {
+                    display: inline-block;
+                    text-indent: 0;
+                    width: 40%;
+                }
+            }
+            .info-date {
+                text-align: left;
+                padding-left: 25px;
+                margin: 5px;
+            }
+            .info-date-item {
+                display: inline-block;
+            }
+            .date {
+                float: right;
             }
         }
     }
+
+    @media (max-width: 650px){
+        .section {
+            flex-direction: column;
+        }
+        .content {
+            width: 100%;
+        }
+    }
 }
+
