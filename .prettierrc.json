@@ -1,5 +1,6 @@
 {
   "tabWidth": 2,
+  "printWidth": 1000000,
   "useTabs": false,
   "semi": true,
   "singleQuote": true,
