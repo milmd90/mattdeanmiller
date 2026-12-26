@@ -2,10 +2,11 @@ import './projects.scss';
 
 import { useMemo, useState } from 'react';
 import Panel from '../../components/panel/Panel';
-
-type Language = 'js-ts' | 'python' | 'cpp';
-type ProjectType = 'website' | 'plugin' | 'blog' | 'kaggle';
-type SortMode = 'favorites' | 'recent';
+import Toolbar, {
+  type Language,
+  type ProjectType,
+  type SortMode,
+} from '../../components/toolbar/Toolbar';
 
 interface PortfolioProject {
   title: string;
@@ -34,7 +35,7 @@ const portfolioProjects: PortfolioProject[] = [
     language: 'cpp',
     type: 'plugin',
     favorite: 3,
-    updatedAt: '2026-12-19',
+    updatedAt: '2022-09-22',
   },
   {
     title: 'Infinite Scroll Blog Post',
@@ -44,7 +45,7 @@ const portfolioProjects: PortfolioProject[] = [
     language: 'js-ts',
     type: 'blog',
     favorite: 4,
-    updatedAt: '2026-12-19',
+    updatedAt: '2021-01-25',
   },
   {
     title: 'Machine Learning Presentation',
@@ -54,7 +55,7 @@ const portfolioProjects: PortfolioProject[] = [
     language: 'python',
     type: 'kaggle',
     favorite: 5,
-    updatedAt: '2026-12-16',
+    updatedAt: '2017-12-16',
   },
   {
     title: 'Creating This Website',
@@ -63,22 +64,9 @@ const portfolioProjects: PortfolioProject[] = [
     language: 'js-ts',
     type: 'website',
     favorite: 2,
-    updatedAt: '2026-12-16',
+    updatedAt: '2017-02-02',
   },
 ];
-
-const languageLabels: Record<Language, string> = {
-  'js-ts': 'JavaScript / TypeScript',
-  python: 'Python',
-  cpp: 'C++',
-};
-
-const typeLabels: Record<ProjectType, string> = {
-  website: 'Website',
-  plugin: 'Plugin',
-  blog: 'Blog',
-  kaggle: 'Kaggle',
-};
 
 export default function Projects() {
   const [language, setLanguage] = useState<Language | 'all'>('all');
@@ -109,63 +97,16 @@ export default function Projects() {
   return (
     <div id='projects'>
       <h2>Portfolio</h2>
-      <section className='portfolio-toolbar' aria-label='Portfolio controls'>
-        <div className='portfolio-controls'>
-          <label className='portfolio-control'>
-            <span>Language</span>
-            <select
-              value={language}
-              onChange={(event) =>
-                setLanguage(event.target.value as Language | 'all')
-              }
-            >
-              <option value='all'>All languages</option>
-              {Object.entries(languageLabels).map(([value, label]) => (
-                <option key={value} value={value}>
-                  {label}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label className='portfolio-control'>
-            <span>Type</span>
-            <select
-              value={projectType}
-              onChange={(event) =>
-                setProjectType(event.target.value as ProjectType | 'all')
-              }
-            >
-              <option value='all'>All types</option>
-              {Object.entries(typeLabels).map(([value, label]) => (
-                <option key={value} value={value}>
-                  {label}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label className='portfolio-control'>
-            <span>Sort by</span>
-            <select
-              value={sortMode}
-              onChange={(event) => setSortMode(event.target.value as SortMode)}
-            >
-              <option value='favorites'>Favorites</option>
-              <option value='recent'>Most recent</option>
-            </select>
-          </label>
-          <button
-            className='toolbar-reset'
-            type='button'
-            onClick={resetFilters}
-          >
-            Reset
-          </button>
-        </div>
-        <p className='portfolio-result-count' aria-live='polite'>
-          Showing {visibleProjects.length}{' '}
-          {visibleProjects.length === 1 ? 'project' : 'projects'}
-        </p>
-      </section>
+      <Toolbar
+        language={language}
+        projectType={projectType}
+        sortMode={sortMode}
+        projectCount={visibleProjects.length}
+        onLanguageChange={setLanguage}
+        onProjectTypeChange={setProjectType}
+        onSortModeChange={setSortMode}
+        onReset={resetFilters}
+      />
       <div className='panels'>
         {visibleProjects.map((project) => (
           <Panel
