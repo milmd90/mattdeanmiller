@@ -89,9 +89,6 @@ export default function Toolbar({
           Reset
         </button>
       </div>
-      <p className='portfolio-result-count' aria-live='polite'>
-        Showing {projectCount} {projectCount === 1 ? 'project' : 'projects'}
-      </p>
     </section>
   );
 }
