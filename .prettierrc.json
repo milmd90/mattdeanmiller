@@ -1,8 +1,9 @@
 {
   "tabWidth": 2,
-  "printWidth": 1000000,
   "useTabs": false,
   "semi": true,
   "singleQuote": true,
-  "jsxSingleQuote": true
+  "jsxSingleQuote": true,
+  "proseWrap": "preserve",
+  "requirePragma": true
 }
