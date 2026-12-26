@@ -66,7 +66,7 @@ export default function BetterEveryTime() {
             <p>
               I used React to build a component-based single page application.
               Some of the benefits of React include reusable components,
-              declarative code, unidirectional data flow, and and efficient
+              declarative code, unidirectional data flow, and efficient
               screen updates.
             </p>
 
@@ -82,14 +82,14 @@ export default function BetterEveryTime() {
             <p>
               I am using the relational database PostgreSQL to store structured
               application data. Currently, I am only storing data relating
-              chords and tabs, but plan to introduce user accousts for saving
+              chords and tabs, but plan to introduce user accounts for saving
               and editing tabs.
             </p>
 
             <h4 className='subsection-header'>GraphQL</h4>
             <p>
-              GraphQL provides an API layer fbetween the server and the
-              postgress database. Instead of requiring a separate endpoint for
+              GraphQL provides an API layer between the server and the
+              PostgreSQL database. Instead of requiring a separate endpoint for
               possible request, the client can request the fields it needs
               through a typed schema, while the server resolves those fields
               from the underlying data sources.

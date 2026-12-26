@@ -17,7 +17,7 @@ export default function JucePlugins() {
                 <p>
                   JUCE provides thorough documentation, tutorials, and even a
                   free course! Using the provided documentation, I first created
-                  the simplest plugin I could imagaine: a simple gain knob.
+                  the simplest plugin I could imagine: a simple gain knob.
                   After I had a working gain plugin,
                 </p>
                 <p>

@@ -97,7 +97,7 @@ function Resume() {
                 </li>
                 <li>
                   Built React UI library with responsive, mobile first,
-                  servers-side-rendered components
+                  server-side rendered components
                 </li>
                 <li>
                   Developed Go microservice for internal payment processing and

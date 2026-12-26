@@ -42,7 +42,7 @@ export default function WebsitePost() {
             <p>
               I used React to build a component-based single page application.
               Some of the benefits of React include reusable components,
-              declarative code, unidirectional data flow, and and efficient
+              declarative code, unidirectional data flow, and efficient
               screen updates.
             </p>
 
@@ -72,9 +72,9 @@ export default function WebsitePost() {
           <div className='section-content'>
             <p>
               This site was originally made using Javascript, Create React App,
-              Babel, Webpack, and Heroku. Recently, I overahuled the application
+              Babel, Webpack, and Heroku. Recently, I overhauled the application
               including converting it to Typescript. Not only does Typescript
-              provide from strict static typing, the transpiler also replaced
+              provide strong static typing, the transpiler also replaced
               Babel and Webpack. The current app uses Vite's React and
               TypeScript template and is hosted on Render. Vite supplies the
               development server and production bundling, replacing the old
