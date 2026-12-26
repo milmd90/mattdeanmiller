@@ -24,7 +24,7 @@
     box-sizing: border-box;
     width: 100%;
     min-height: 44px;
-    padding: 8px 34px 8px 11px;
+    padding: 6px;
     border: 1px solid rgba(38, 54, 59, 0.18);
     border-radius: 8px;
     background-color: #fff;
@@ -34,8 +34,7 @@
     cursor: pointer;
 
     &:focus-visible {
-      outline: 2px solid #397c70;
-      outline-offset: 2px;
+      outline: none;
     }
   }
 }
@@ -53,12 +52,7 @@
   cursor: pointer;
 
   &:hover {
-    background: #f0f5f3;
-  }
-
-  &:focus-visible {
-    outline: 2px solid #397c70;
-    outline-offset: 2px;
+    background: #f8f8f8;
   }
 }
 
