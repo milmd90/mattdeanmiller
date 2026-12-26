@@ -1,3 +1,5 @@
+import Footer from '../components/footer/Footer';
+
 function Home() {
     return (
         <div id='home'>
@@ -20,6 +22,7 @@ function Home() {
                     GitHub
                 </a>.
             </p>
+            <Footer />
         </div>
     );
 }

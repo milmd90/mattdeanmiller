@@ -22,7 +22,7 @@ function Resume() {
                             </div>
                             <ul className='info'>
                                 <li className='subheader'>Classroom Tutor</li>
-                                <li>Instructor for Math, Reading, and Writing, specializing in upper level Math and SAT Prep	</li>
+                                <li>Instructor for Math, Reading, and Writing, specializing in upper level Math and SAT Prep</li>
                                 <li>In person and virtual instruction with students of all ages</li>
                             </ul>
                         </div>

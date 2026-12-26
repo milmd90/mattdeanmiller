@@ -16,7 +16,7 @@ function Header() {
                 <div className='header-links'>
                     <Link to='/about'>RESUME & CV</Link>
                     <Link to='/projects'>PORTFOLIO</Link>
-                    <Link to='/tutoring'>TUTORING</Link>
+                    {/* <Link to='/tutoring'>TUTORING</Link> */}
                 </div>
             </div>
             <div className='mobile-header'>
@@ -30,9 +30,9 @@ function Header() {
                     <Link to='/projects' aria-label='Portfolio' title='Portfolio'>
                         <FontAwesomeIcon icon={faBriefcase} aria-hidden='true' />
                     </Link>
-                    <Link to='/tutoring' aria-label='Tutoring' title='Tutoring'>
+                    {/* <Link to='/tutoring' aria-label='Tutoring' title='Tutoring'>
                         <FontAwesomeIcon icon={faChalkboardUser} aria-hidden='true' />
-                    </Link>
+                    </Link> */}
                 </div>
             </div>
         </div>
