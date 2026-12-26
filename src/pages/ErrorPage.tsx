@@ -1,9 +1,9 @@
 function ErrorPage() {
-    return (
-        <div>
-            <div>Error</div>
-        </div>
-    );
+  return (
+    <div>
+      <div>Error</div>
+    </div>
+  );
 }
 
 export default ErrorPage;

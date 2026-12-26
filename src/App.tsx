@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
-import '../public/sass/main.scss'
+import '../public/sass/main.scss';
 
 import Base from './components/Base';
 
@@ -19,28 +19,28 @@ import InfiniteScrollPost from './projects/InfiniteScrollPost';
 import BetterEveryTime from './projects/BetterEveryTime';
 
 function App() {
-    return (
-        <BrowserRouter>
-            <Routes>
-                <Route path='/' element={<Base />}>
-                    <Route index element={<Home />} />
-                    <Route path='about' element={<ResumeCV />} />
-                    <Route path='resume' element={<Resume />} />
-                    <Route path='cv' element={<CV />} />
-                    <Route path='projects' element={<Projects />} />
-                    <Route path='tutoring' element={<Tutoring />} />
-                    <Route path='project/'>
-                      <Route path='bettereverytime' element={<BetterEveryTime />} />
-                      <Route path='juce-plugins' element={<JucePlugins />} />
-                      <Route path='infinite-scroll' element={<InfiniteScrollPost />} />
-                      <Route path='data-science' element={<DataScience />} />
-                      <Route path='website' element={<Website />} />
-                    </Route>
-                </Route>
-                <Route path='*' element={<ErrorPage />} />
-            </Routes>
-        </BrowserRouter>
-    );
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path='/' element={<Base />}>
+          <Route index element={<Home />} />
+          <Route path='about' element={<ResumeCV />} />
+          <Route path='resume' element={<Resume />} />
+          <Route path='cv' element={<CV />} />
+          <Route path='projects' element={<Projects />} />
+          <Route path='tutoring' element={<Tutoring />} />
+          <Route path='project/'>
+            <Route path='bettereverytime' element={<BetterEveryTime />} />
+            <Route path='juce-plugins' element={<JucePlugins />} />
+            <Route path='infinite-scroll' element={<InfiniteScrollPost />} />
+            <Route path='data-science' element={<DataScience />} />
+            <Route path='website' element={<Website />} />
+          </Route>
+        </Route>
+        <Route path='*' element={<ErrorPage />} />
+      </Routes>
+    </BrowserRouter>
+  );
 }
 
 export default App;
