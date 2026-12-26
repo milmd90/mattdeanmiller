@@ -1,119 +1,119 @@
 /* General elements */
 * {
-    font-family: 'Raleway', sans-serif;
-    color: black;
-    background: inherit;
+  font-family: 'Raleway', sans-serif;
+  color: black;
+  background: inherit;
 }
 
 body {
-    margin: 0;
-    background-color: #f0f0f0;
+  margin: 0;
+  background-color: #f0f0f0;
 }
 
 h1, h2, h3, h4, h5, h6 {
-    margin-top: 0;
+  margin-top: 0;
 }
 
 a {
-    text-decoration: none;
+  text-decoration: none;
 
-    &.text-link {
-        color: #397c70;
-    }
+  &.text-link {
+    color: #397c70;
+  }
 }
 
 img {
-    &.center {
-        margin: auto;
-        display: block;
-    }
+  &.center {
+    margin: auto;
+    display: block;
+  }
 }
 
 div {
-    vertical-align: top;
+  vertical-align: top;
 }
 
 .center {
-    text-align: center;
+  text-align: center;
 }
 
 .div-nest {
-    margin-left: 40px;
-    margin-right: 40px;
+  margin-left: 40px;
+  margin-right: 40px;
 }
 
 .grid-wrapper {
-    display: grid;
-    grid-template-columns: repeat(12, 1fr);
-    grid-gap: 10px;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-gap: 10px;
 
-    img {
-        width: 100%;
-        height: auto;
-    }
+  img {
+    width: 100%;
+    height: auto;
+  }
 
-    .grid-4 {
-        grid-column-end: span 4;
-    }
+  .grid-4 {
+    grid-column-end: span 4;
+  }
 
-    .grid-6 {
-        grid-column-end: span 6;
-    }
+  .grid-6 {
+    grid-column-end: span 6;
+  }
 
-    .grid-8 {
-        grid-column-end: span 8;
-    }
+  .grid-8 {
+    grid-column-end: span 8;
+  }
 
-    .grid-12 {
-        grid-column-end: span 12;
-    }
+  .grid-12 {
+    grid-column-end: span 12;
+  }
 }
 
 
 .ib {
-    display: inline-block;
-     &.ib-2 {
-        height: auto;
-        width: 16.666666%
-    }
-    &.ib-3 {
-       height: auto;
-       width: 25%
-    }
-    &.ib-4 {
-        height: auto;
-        width: 33.333333%
-    }
-    &.ib-6 {
-        height: auto;
-        width: 50%
-    }
-    &.ib-8 {
-        height: auto;
-        width: 66.666666%
-    }
-    &.ib-9 {
-        height: auto;
-        width: 75%
-    }
+  display: inline-block;
+  &.ib-2 {
+    height: auto;
+    width: 16.666666%
+  }
+  &.ib-3 {
+    height: auto;
+    width: 25%
+  }
+  &.ib-4 {
+    height: auto;
+    width: 33.333333%
+  }
+  &.ib-6 {
+    height: auto;
+    width: 50%
+  }
+  &.ib-8 {
+    height: auto;
+    width: 66.666666%
+  }
+  &.ib-9 {
+    height: auto;
+    width: 75%
+  }
 }
 
 .quote {
-    max-width: 600px;
-    padding: 20px;
-    margin: 0 auto;
-    text-align: center;
+  max-width: 600px;
+  padding: 20px;
+  margin: 0 auto;
+  text-align: center;
 }
 
 .headshot {
-    border-radius: 50%;
-    max-width: 500px;
-    width: 50%;
-    margin: 30px auto 30px auto;
+  border-radius: 50%;
+  max-width: 500px;
+  width: 50%;
+  margin: 30px auto 30px auto;
 }
 
 .page {
-    margin: 80px 0;
-    text-align: center;
-    padding: 0 20px
+  margin: 80px 0;
+  text-align: center;
+  padding: 0 20px
 }
