@@ -101,7 +101,6 @@ export default function Projects() {
         language={language}
         projectType={projectType}
         sortMode={sortMode}
-        projectCount={visibleProjects.length}
         onLanguageChange={setLanguage}
         onProjectTypeChange={setProjectType}
         onSortModeChange={setSortMode}

@@ -8,7 +8,6 @@ interface ToolbarProps {
   language: Language | 'all';
   projectType: ProjectType | 'all';
   sortMode: SortMode;
-  projectCount: number;
   onLanguageChange: (language: Language | 'all') => void;
   onProjectTypeChange: (projectType: ProjectType | 'all') => void;
   onSortModeChange: (sortMode: SortMode) => void;
@@ -32,7 +31,6 @@ export default function Toolbar({
   language,
   projectType,
   sortMode,
-  projectCount,
   onLanguageChange,
   onProjectTypeChange,
   onSortModeChange,
