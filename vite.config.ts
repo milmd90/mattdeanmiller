@@ -67,11 +67,10 @@ function assetServiceWorkerPlugin(): Plugin {
 }
 
 // https://vite.dev/config/
-export default defineConfig({
-  devtools: {
-    // Remove this `apply` property to enable devtools for build as well
-    apply: 'serve',
-  },
+export default defineConfig(({ command, mode }) => ({
+  ...(command === 'serve' && mode === 'development'
+    ? { devtools: { apply: 'serve' as const } }
+    : {}),
   server: {
     allowedHosts: ['mattdeanmiller-iftj.onrender.com', 'mattdeanmiller.com'],
     host: '0.0.0.0',
@@ -86,4 +85,4 @@ export default defineConfig({
     babel({ presets: [reactCompilerPreset()] }),
     assetServiceWorkerPlugin(),
   ],
-});
+}));
