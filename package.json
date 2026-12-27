@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "start": "vite",
-    "dev": "vite --mode development",
+    "start": "vite preview --host 0.0.0.0",
+    "dev": "vite --host 0.0.0.0 --mode development",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "format": "prettier --write .",

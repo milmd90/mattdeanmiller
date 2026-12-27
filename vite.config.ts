@@ -68,23 +68,26 @@ function assetServiceWorkerPlugin(): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig(({ command, mode }) => {
-  const isLocalDevelopment = command === 'serve' && mode === 'development';
+  const isLocalDevelopment =
+    command === 'serve' &&
+    mode === 'development' &&
+    process.env.NODE_ENV !== 'production';
 
   return {
     ...(isLocalDevelopment ? { devtools: { apply: 'serve' as const } } : {}),
-  server: {
-    allowedHosts: ['mattdeanmiller-iftj.onrender.com', 'mattdeanmiller.com'],
-    host: '0.0.0.0',
-    port,
-  },
-  preview: {
-    host: '0.0.0.0',
-    port,
-  },
-  plugins: [
-    react(),
-    babel({ presets: [reactCompilerPreset()] }),
-    assetServiceWorkerPlugin(),
-  ],
+    server: {
+      allowedHosts: ['mattdeanmiller-iftj.onrender.com', 'mattdeanmiller.com'],
+      host: '0.0.0.0',
+      port,
+    },
+    preview: {
+      host: '0.0.0.0',
+      port,
+    },
+    plugins: [
+      react(),
+      babel({ presets: [reactCompilerPreset()] }),
+      assetServiceWorkerPlugin(),
+    ],
   };
 });
