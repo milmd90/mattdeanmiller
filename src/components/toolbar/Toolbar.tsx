@@ -56,7 +56,7 @@ export default function Toolbar({
           </select>
         </label>
         <label className='portfolio-control'>
-          <span>Type</span>
+          <span>Project Type</span>
           <select
             value={projectType}
             onChange={(event) =>
