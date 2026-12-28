@@ -1,7 +1,7 @@
 export default function JucePlugins() {
   return (
     <main className='project'>
-      <h2>Juce Plugins</h2>
+      <h2>Juce Limiter Plugin</h2>
       <div className='project-content'>
         <section>
           <h3 className='section-header'>Overview</h3>
