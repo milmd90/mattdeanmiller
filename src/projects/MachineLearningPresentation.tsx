@@ -9,31 +9,24 @@ export default function DataScience() {
             <div className='project-grid'>
               <div className='grid-8'>
                 <p>
-                  I gave a presentation on the Kings County Housing dataset in
-                  the Machine Learning course at SMU.
+                  I gave a presentation to the OrderMyGear engineering team introducing fundamental concepts in Machine Learning.
                 </p>
                 <p>
-                  My presentation slides are available for download&nbsp;
                   <a
                     className='text-link'
                     target='_blank'
                     rel='noopener noreferrer'
-                    href='https://docs.google.com/presentation/d/1lFIURr08p5ZD-eYwxQV9PucNBUPcbnumWUzTyE_TtO8/edit?usp=sharing'
+                    href='https://milmd90.github.io/machine-learning-presentation/'
                   >
-                    here
+                    View the presentation
                   </a>
-                  .
-                </p>
-                <p>
-                  I used the Jupyter Notebook, scikit-learn, and Python to
-                  present these ideas.
                 </p>
               </div>
               <div className='grid-4'>
                 <img
                   className='center'
                   src='/assets/learningfromdata.jpg'
-                  alt='Learning from data'
+                  alt='Learning from Data'
                 />
               </div>
             </div>

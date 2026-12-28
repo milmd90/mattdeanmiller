@@ -12,11 +12,12 @@ import Projects from './pages/projects/Projects';
 import Resume from './pages/resume/Resume';
 import Tutoring from './pages/tutoring/Tutoring';
 
-import Website from './projects/Website';
-import DataScience from './projects/DataScience';
-import JucePlugins from './projects/JucePlugins';
-import InfiniteScrollPost from './projects/InfiniteScrollPost';
 import BetterEveryTime from './projects/BetterEveryTime';
+import InfiniteScrollPost from './projects/InfiniteScrollPost';
+import JucePlugins from './projects/JucePlugins';
+import KaggleProject from './projects/KaggleProject';
+import MachineLearningPresentation from './projects/MachineLearningPresentation';
+import Website from './projects/Website';
 
 function App() {
   return (
@@ -33,7 +34,8 @@ function App() {
             <Route path='bettereverytime' element={<BetterEveryTime />} />
             <Route path='juce-plugins' element={<JucePlugins />} />
             <Route path='infinite-scroll' element={<InfiniteScrollPost />} />
-            <Route path='data-science' element={<DataScience />} />
+            <Route path='machine-learning-presentation' element={<MachineLearningPresentation />} />
+            <Route path='kaggle-project' element={<KaggleProject />} />
             <Route path='website' element={<Website />} />
           </Route>
         </Route>

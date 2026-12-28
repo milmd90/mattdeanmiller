@@ -12,7 +12,7 @@ interface PortfolioProject {
   title: string;
   image: string;
   href: string;
-  language: Language;
+  language?: Language;
   type: ProjectType;
   favorite: number;
   updatedAt: string;
@@ -43,15 +43,23 @@ const portfolioProjects: PortfolioProject[] = [
       'https://www.ordermygear.com/wp-content/uploads/2021/10/OMG-Engineering-Greenfield-Blog-Images-pagination.png',
     href: '/project/infinite-scroll',
     language: 'js-ts',
-    type: 'blog',
+    type: 'article',
     favorite: 4,
     updatedAt: '2021-01-25',
   },
   {
     title: 'Machine Learning Presentation',
+    image: '/assets/learningfromdata.jpg',
+    href: '/project/machine-learning-presentation',
+    type: 'article',
+    favorite: 6,
+    updatedAt: '2017-12-16',
+  },
+  {
+    title: 'Kaggle Project',
     image:
       'https://www.kaggle.com/static/images/kaggle-wordmark-gradient-square.png',
-    href: '/project/data-science',
+    href: '/project/kaggle-project',
     language: 'python',
     type: 'kaggle',
     favorite: 5,

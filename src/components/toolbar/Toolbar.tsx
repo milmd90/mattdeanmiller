@@ -1,7 +1,7 @@
 import './toolbar.scss';
 
 export type Language = 'js-ts' | 'python' | 'cpp';
-export type ProjectType = 'website' | 'plugin' | 'blog' | 'kaggle';
+export type ProjectType = 'website'| 'kaggle'| 'plugin' | 'article';
 export type SortMode = 'favorites' | 'recent';
 
 interface ToolbarProps {
@@ -23,7 +23,7 @@ const languageLabels: Record<Language, string> = {
 const typeLabels: Record<ProjectType, string> = {
   website: 'Website',
   plugin: 'Plugin',
-  blog: 'Blog',
+  article: 'Article',
   kaggle: 'Kaggle',
 };
 
