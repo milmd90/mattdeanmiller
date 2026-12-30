@@ -22,7 +22,7 @@ export default function InfiniteScrollPost() {
                 rel='noopener noreferrer'
                 href='https://www.ordermygear.com/blog/the-advantages-of-infinite-scroll-and-intersection-observer-api/'
               >
-                Read the article
+                View the blog post
               </a>
             </p>
           </div>
