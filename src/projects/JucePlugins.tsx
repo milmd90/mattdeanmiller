@@ -9,16 +9,14 @@ export default function JucePlugins() {
             <div className='project-grid'>
               <div className='grid-8'>
                 <p>
-                  I created my first audio plugins with the JUCE framework, an
-                  open-source toolkit for building audio applications and
-                  effects in C++. Juce plugins can be exported in formats
-                  supported by major digital audio workstations (DAWs).
+                  I created an audio limiter plugin using the Juce framework.
+                  This plugin can be used by digital audio workstations to 
+                  attenuate audio levels. 
+                  The plugin has simple controls for stereo input levels, threshold, 
+                  ceiling, and release which can be used to limit the dynamic range of 
+                  of any digital audio signal. 
                 </p>
                 <p>
-                  JUCE provides thorough documentation, tutorials, and even a
-                  free course! Using the provided documentation, I first created
-                  the simplest plugin I could imagine: a simple gain knob.
-                  After I had a working gain plugin,
                 </p>
                 <p>
                   <a
@@ -45,6 +43,19 @@ export default function JucePlugins() {
                 </a>
               </div>
             </div>
+          </div>
+        </section>
+        <section>
+          <h3 className='section-header'>JUCE Framework</h3>
+          <div className='section-content'>
+            <p>
+              JUCE is an open-source framework for building audio 
+              applications and effects in C++. 
+              Juce plugins can be exported in formats
+              supported by major digital audio workstations (DAWs).
+              JUCE provides thorough documentation, tutorials, and even a
+              free course!
+            </p>
           </div>
         </section>
       </div>
