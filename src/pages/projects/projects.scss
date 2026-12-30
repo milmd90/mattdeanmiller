@@ -87,6 +87,11 @@
     .grid-12 {
       grid-column: 1 / -1;
     }
+
+    .grid-img {
+      justify-content: center;
+      padding-left: 20px;
+    }
   }
 
   .project-content {

@@ -41,7 +41,7 @@ export default function DataScience() {
                 </p>
               </div>
             </div>
-            <div className='grid-3'>
+            <div className='grid-3 grid-img'>
               <a
                 href='https://work.caltech.edu/telecourse'
                 target='_blank'

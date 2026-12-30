@@ -28,7 +28,7 @@ export default function JucePlugins() {
                 </p>
               </div>
             </div>
-            <div className='grid-4'>
+            <div className='grid-4 grid-img'>
               <a
                 href='https://github.com/milmd90/juce-limiter-plugin'
                 target='_blank'

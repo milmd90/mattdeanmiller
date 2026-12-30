@@ -30,7 +30,7 @@ export default function BetterEveryTime() {
                 </p>
               </div>
             </div>
-            <div className='grid-4'>
+            <div className='grid-4 grid-img'>
               <a
                 href='https://www.bettereverytime.net/tabulator'
                 target='_blank'
