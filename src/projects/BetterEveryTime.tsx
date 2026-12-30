@@ -4,10 +4,10 @@ export default function BetterEveryTime() {
       <h2>Better Every Time</h2>
       <div className='project-content'>
         <section>
-          <h3 className='section-header'>Overview</h3>
-          <div className='section-content'>
-            <div className='project-grid'>
-              <div className='grid-8'>
+          <div className='project-grid'>
+            <div className='grid-8'>
+              <h3 className='section-header'>Overview</h3>
+              <div className='section-content'>
                 <p>
                   Better Every Time is a website I made with tools and lessons
                   for guitarists. There are three main pages: the Tabulator,
@@ -29,28 +29,28 @@ export default function BetterEveryTime() {
                   </a>
                 </p>
               </div>
-              <div className='grid-4'>
-                <a
-                  href='https://www.bettereverytime.net/tabulator'
-                  target='_blank'
-                  rel='noopener noreferrer'
-                >
-                  <img
-                    className='center'
-                    src='/assets/tabulator.png'
-                    alt='tabulator'
-                  />
-                </a>
-              </div>
+            </div>
+            <div className='grid-4'>
+              <a
+                href='https://www.bettereverytime.net/tabulator'
+                target='_blank'
+                rel='noopener noreferrer'
+              >
+                <img
+                  className='center'
+                  src='/assets/tabulator.png'
+                  alt='tabulator'
+                />
+              </a>
             </div>
           </div>
         </section>
         {/* <section>
-                    <h3 className='section-header'>Architecture</h3>
-                    <div className='section-content'>
+          <h3 className='section-header'>Architecture</h3>
+          <div className='section-content'>
 
-                    </div>
-                </section> */}
+          </div>
+        </section> */}
         <section>
           <h3 className='section-header'>Languages & Tools</h3>
           <div className='section-content'>

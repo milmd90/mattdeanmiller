@@ -28,10 +28,10 @@ export default function DataScience() {
           </div>
         </section>
         <section>
-          <h3 className='section-header'>Caltech Online Course</h3>
-          <div className='section-content'>
-            <div className='project-grid'>
-              <div className='grid-9'>
+          <div className='project-grid'>
+            <div className='grid-9'>
+              <h3 className='section-header'>Caltech Online Course</h3>
+              <div className='section-content'>
                 <p>
                   The content discussed in this presentation
                   comes from Learning From Data, the Caltech online course 
@@ -40,19 +40,19 @@ export default function DataScience() {
                   interested in exploring data science and machine learning.
                 </p>
               </div>
-              <div className='grid-3'>
-                <a
-                  href='https://work.caltech.edu/telecourse'
-                  target='_blank'
-                  rel='noopener noreferrer'
-                >
-                  <img
-                    className='center'
-                    src='/assets/learningfromdata.jpg'
-                    alt='Learning from Data'
-                  />
-                </a>
-              </div>
+            </div>
+            <div className='grid-3'>
+              <a
+                href='https://work.caltech.edu/telecourse'
+                target='_blank'
+                rel='noopener noreferrer'
+              >
+                <img
+                  className='center'
+                  src='/assets/learningfromdata.jpg'
+                  alt='Learning from Data'
+                />
+              </a>
             </div>
           </div>
         </section>

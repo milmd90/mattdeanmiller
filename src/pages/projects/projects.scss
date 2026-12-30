@@ -1,23 +1,14 @@
-#projects {
-  width: min(100% - 32px, 1040px);
-  margin: 32px auto 64px;
+// #projects {
+//   width: min(100% - 32px, 1040px);
+//   margin: 32px auto 64px;
+// }
 
-  > h2 {
-    margin-bottom: 24px;
-  }
-
-  img {
-    border-radius: 6px;
-  }
-}
-
-@media (max-width: 650px) {
-  #projects {
-    width: min(100% - 20px, 1040px);
-    margin-top: 20px;
-  }
-
-}
+// @media (max-width: 650px) {
+//   #projects {
+//     width: min(100% - 20px, 1040px);
+//     margin-top: 20px;
+//   }
+// }
 
 .project {
   box-sizing: border-box;
@@ -54,6 +45,7 @@
     margin: 0 auto;
     border-radius: 6px;
     object-fit: contain;
+    box-sizing: border-box;
   }
 
   a {
@@ -70,6 +62,12 @@
   .project-grid {
     display: grid;
     grid-template-columns: repeat(12, minmax(0, 1fr));
+
+    div {
+      display: flex;
+      flex-direction: column;
+      // justify-content: center;
+    }
 
     .grid-3 {
       grid-column: span 3;
