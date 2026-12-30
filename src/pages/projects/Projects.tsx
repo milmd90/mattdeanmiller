@@ -47,16 +47,16 @@ const portfolioProjects: PortfolioProject[] = [
     favorite: 5,
     updatedAt: '2021-01-25',
   },
-  {
-    title: 'Kaggle Project',
-    image:
-      'https://www.kaggle.com/static/images/kaggle-wordmark-gradient-square.png',
-    href: '/project/kaggle-project',
-    language: 'python',
-    type: 'kaggle',
-    favorite: 3,
-    updatedAt: '2018-02-06',
-  },
+  // {
+  //   title: 'Kaggle Project',
+  //   image:
+  //     'https://www.kaggle.com/static/images/kaggle-wordmark-gradient-square.png',
+  //   href: '/project/kaggle-project',
+  //   language: 'python',
+  //   type: 'kaggle',
+  //   favorite: 3,
+  //   updatedAt: '2018-02-06',
+  // },
   {
     title: 'Machine Learning Presentation',
     image: '/assets/learningfromdata.jpg',
