@@ -28,16 +28,16 @@ export default function DataScience() {
           </div>
         </section>
         <section>
-          <h3 className='section-header'>CalTech Online Course</h3>
+          <h3 className='section-header'>Caltech Online Course</h3>
           <div className='section-content'>
             <div className='project-grid'>
               <div className='grid-9'>
                 <p>
-                  The content from my presentation (including some graphics)
-                  comes from "Learning From Data" the CalTech online course 
+                  The content discussed in this presentation
+                  comes from Learning From Data, the Caltech online course 
                   and associated textbook.
-                  I highly recommend both the class and book for anyone interested
-                  in exploring the fields of Data Science and Machine Learning.
+                  I highly recommend both the course and textbook for anyone 
+                  interested in exploring data science and machine learning.
                 </p>
               </div>
               <div className='grid-3'>
